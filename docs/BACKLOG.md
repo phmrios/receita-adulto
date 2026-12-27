@@ -5,12 +5,12 @@
 **P0** bloqueia o uso · **P1** importante · **P2** desejável
 
 - [x] **P0** Revisar as posologias em [REVISAO_DOSES](REVISAO_DOSES.md)
-- [ ] **P0** Revisar as fichas de ACLS, CAD e Hidratação
+- [x] **P0** Revisar as fichas de ACLS, CAD e Hidratação
 - [x] **P0** Conferir as 78 posologias sem fonte
 - [ ] **P1** Registrar a bula ou o protocolo de referência, começando pelos mais usados
 - [ ] **P1** Criar modelos para mais medicamentos
 - [x] **P1** Criar o repositório no GitHub
-- [ ] **P1** Publicar o site
+- [x] **P1** Publicar o site
 - [ ] **P1** Testar em celulares
 - [ ] **P2** Guardar receitas favoritas no aparelho, sem dados do paciente
 - [ ] **P2** Ampliar as associações de risco

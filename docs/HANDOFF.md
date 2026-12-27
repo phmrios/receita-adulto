@@ -6,7 +6,7 @@
 
 ## Onde paramos
 
-O site foi refeito para adultos e funciona por medicamento. As posologias foram aprovadas em bloco pelo responsável em 26/12/2026. As fichas de ACLS, CAD e Hidratação aguardam revisão.
+O site foi refeito para adultos e funciona por medicamento. As posologias foram aprovadas em bloco pelo responsável em 26/12/2026. As fichas de ACLS, CAD e Hidratação foram aprovadas no mesmo dia. O site está em <https://phmrios.github.io/receita-adulto/>, publicado a partir da `main`: todo push atualiza o site.
 
 ## Comece por aqui
 
@@ -22,7 +22,7 @@ O site foi refeito para adultos e funciona por medicamento. As posologias foram 
 - Não crie dose sem fonte e revisão médica.
 - O repositório é `phmrios/receita-adulto`. Nunca envie este projeto para o pediátrico, `phmrios/receita`.
 
-## Pontos clínicos a conferir
+## Pontos clínicos sem confirmação na fonte
 
 - **CAD:** glicemia < 200 mg/dL e pH >= 7,3 ou bicarbonato >= 18 na resolução não puderam ser lidos na fonte. A conduta em choque também não consta nela.
 - **CAD:** o consenso original não abriu; foi usada a revisão do CCJM.

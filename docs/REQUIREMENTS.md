@@ -22,7 +22,7 @@ Situação: ✅ atendido · 🟡 parcial · ⬜ não atendido
 
 | ID | Requisito | Situação |
 |---|---|---|
-| RS-01 | Ter revisão médica de todas as posologias | ✅ Aprovadas pelo responsável em 26/12/2026; faltam as fichas |
+| RS-01 | Ter revisão médica de todas as posologias e fichas | ✅ Aprovadas pelo responsável em 26/12/2026 |
 | RS-02 | Ter fonte registrada em cada posologia | 🟡 314 de 392 apontam para o guia, que não foi validado contra as bulas |
 | RS-03 | Alertar sobre classe repetida e associações de risco | 🟡 Algumas associações; só medicamentos com modelo |
 | RS-04 | Alertar sobre alergia, gestação e função renal | 🟡 Texto por medicamento, sem dados do paciente |

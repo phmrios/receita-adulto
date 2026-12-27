@@ -17,6 +17,7 @@ Mais recente primeiro. O DEVLOG registra o trabalho; o [CHANGELOG](CHANGELOG.md)
 - Cada modelo gerado do guia foi cruzado com ele por dose e intervalo. Copiar e Imprimir testados no Chrome.
 - O responsável declarou corretas as 392 posologias, sem correções. Todas passaram a `revisado: true`.
 - Criado o repositório `phmrios/receita-adulto` e feito o primeiro commit.
+- O responsável aprovou as fichas de ACLS, CAD e Hidratação. Site publicado pelo GitHub Pages.
 
 ## 26/12/2026 — organização
 

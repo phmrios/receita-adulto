@@ -4,7 +4,9 @@
 
 Site de apoio ao médico no plantão, para pacientes a partir de 18 anos. O médico escolhe os medicamentos, ajusta os campos e copia a receita em texto puro. Funciona no celular ou no computador e, depois do primeiro acesso, sem internet.
 
-> As posologias foram aprovadas pelo responsável em 26/12/2026. As fichas de ACLS, CAD e Hidratação ainda aguardam revisão. Veja [STATUS](docs/STATUS.md).
+> Site: <https://phmrios.github.io/receita-adulto/>
+>
+> As posologias e as fichas foram aprovadas pelo responsável em 26/12/2026. Veja [STATUS](docs/STATUS.md).
 
 ## Páginas
 
