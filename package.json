@@ -1,0 +1,10 @@
+{
+  "name": "receita-adulto",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "guia": "node scripts/importar-guia.mjs",
+    "revisao": "node scripts/gerar-revisao.mjs"
+  }
+}

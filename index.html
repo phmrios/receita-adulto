@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#005a9c" />
+    <title>Receita — Adulto</title>
+    <link rel="manifest" href="assets/manifest.webmanifest" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar" aria-label="Páginas">
+      <ul>
+        <li><a href="index.html" class="active" aria-current="page">Receita</a></li>
+        <li><a href="paginas/acls.html">ACLS</a></li>
+        <li><a href="paginas/cad.html">CAD</a></li>
+        <li><a href="paginas/hidratacao.html">Hidratação</a></li>
+        <li><a href="paginas/encaminhamento.html">Encaminhamento</a></li>
+      </ul>
+    </nav>
+
+    <main class="container">
+      <h1>Receita — Adulto</h1>
+      <div id="erro-cadastro" class="mensagem" role="alert" hidden></div>
+
+      <section>
+        <h2>Medicamentos</h2>
+        <div class="linha">
+          <div class="campo campo-largo">
+            <label for="busca">Buscar</label>
+            <input type="search" id="busca" placeholder="Ex: losartana" autocomplete="off" />
+          </div>
+          <div class="campo">
+            <label for="grupo">Grupo</label>
+            <select id="grupo"><option value="">Todos</option></select>
+          </div>
+          <div class="campo campo-curto">
+            <label for="idade">Idade</label>
+            <input type="number" id="idade" min="18" max="120" inputmode="numeric" placeholder="opcional" />
+          </div>
+        </div>
+        <div id="erro-idade" class="mensagem" role="alert" hidden></div>
+        <p id="contagem" class="nota" role="status"></p>
+        <ul id="resultados-busca" class="opcoes"></ul>
+      </section>
+
+      <section>
+        <h2>Itens da receita</h2>
+        <p id="vazio" class="nota">Busque um medicamento para começar.</p>
+        <ol id="itens" class="cartoes"></ol>
+        <button type="button" id="limpar" class="secundario" hidden>Limpar receita</button>
+      </section>
+
+      <section>
+        <h2>Receita</h2>
+        <div id="avisos" class="mensagem" role="status" hidden></div>
+        <pre id="resultado" class="resultado"></pre>
+      <div class="acoes">
+        <button type="button" class="secundario" data-copiar="#resultado">Copiar</button>
+        <button type="button" class="secundario" data-imprimir="#resultado">Imprimir</button>
+        <span class="mensagem" role="status" hidden></span>
+      </div>
+      </section>
+    </main>
+
+    <footer class="rodape">Ferramenta de apoio. <strong>Sempre confira as doses antes de prescrever.</strong> Os avisos não cobrem todas as interações e contraindicações.</footer>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

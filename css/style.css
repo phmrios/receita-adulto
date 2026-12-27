@@ -1,0 +1,434 @@
+/* ===========================
+   Tokens (claro / escuro)
+   =========================== */
+:root {
+  color-scheme: light dark;
+  --accent: #005a9c;
+  --accent-hover: #00467a;
+  --on-accent: #ffffff;
+  --bg: #f4f6f9;
+  --surface: #ffffff;
+  --surface-2: #f6f7f9;
+  --fg: #1f2933;
+  --fg-muted: #5b6573;
+  --border: #d0d5dc;
+  --focus: #ffbf47;
+  --erro-bg: #fdecea;
+  --erro-fg: #8a1c12;
+  --aviso-bg: #fff6e0;
+  --aviso-fg: #6b4a00;
+  --ok-bg: #e7f6ec;
+  --ok-fg: #1d5e33;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --accent: #4da3e0;
+    --accent-hover: #74b8ea;
+    --on-accent: #0b1a26;
+    --bg: #12161b;
+    --surface: #1b2128;
+    --surface-2: #232a33;
+    --fg: #e6e9ed;
+    --fg-muted: #a0a9b4;
+    --border: #36404b;
+    --erro-bg: #3d1a17;
+    --erro-fg: #ffb4ab;
+    --aviso-bg: #3a2f12;
+    --aviso-fg: #ffd98a;
+    --ok-bg: #173323;
+    --ok-fg: #9fe0b5;
+  }
+}
+
+/* ===========================
+   Base
+   =========================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 760px;
+  margin: 1rem auto;
+  background: var(--surface);
+  padding: 1rem 1.5rem 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+h1,
+h2 {
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 0.25rem;
+  margin-top: 1.25rem;
+}
+
+h1 {
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.15rem;
+}
+
+/* ===========================
+   Formulários
+   =========================== */
+label {
+  display: block;
+  margin-top: 0.75rem;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea,
+button {
+  width: 100%;
+  padding: 0.65rem;
+  margin-top: 0.3rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  font: inherit;
+  background: var(--surface);
+  color: var(--fg);
+}
+
+button {
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: var(--accent-hover);
+}
+
+button.secundario {
+  background: var(--surface-2);
+  color: var(--fg);
+  border: 1px solid var(--border);
+  width: auto;
+  padding: 0.5rem 1rem;
+  margin-top: 0.5rem;
+}
+
+button.secundario:hover {
+  background: var(--border);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.linha {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.campo {
+  flex: 1 1 200px;
+}
+
+.campo-com-unidade {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.campo-com-unidade select {
+  width: auto;
+}
+
+/* ===========================
+   Busca e itens da receita
+   =========================== */
+[hidden] {
+  display: none !important;
+}
+
+.campo-largo {
+  flex: 2 1 240px;
+}
+
+.campo-curto {
+  flex: 0 1 110px;
+}
+
+.nota {
+  margin: 0.4rem 0 0;
+  font-size: 0.88rem;
+  color: var(--fg-muted);
+}
+
+.opcoes,
+.cartoes {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+}
+
+.opcoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.4rem;
+  max-height: 20rem;
+  overflow-y: auto;
+}
+
+button.opcao {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  height: 100%;
+  margin: 0;
+  text-align: left;
+  font-weight: 600;
+  background: var(--surface-2);
+  color: var(--fg);
+  border: 1px solid var(--border);
+}
+
+button.opcao:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+button.opcao:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+button.opcao small {
+  font-weight: normal;
+  color: var(--fg-muted);
+  white-space: nowrap;
+}
+
+.cartao {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.75rem 1rem 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.guia {
+  margin-top: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  border-left: 3px solid var(--accent);
+  background: var(--surface-2);
+}
+
+.guia summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.guia p {
+  margin: 0.4rem 0 0;
+}
+
+.guia a {
+  color: var(--accent);
+}
+
+.cartao-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.cartao-topo h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.cartao-topo button.secundario {
+  margin: 0;
+}
+
+/* ===========================
+   Resultados e mensagens
+   =========================== */
+pre.resultado {
+  background: var(--surface-2);
+  color: var(--fg);
+  padding: 1rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 0.92rem;
+  min-height: 3rem;
+  margin: 0.75rem 0 0;
+}
+
+.acoes {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.acoes .mensagem {
+  margin: 0.5rem 0 0;
+  padding: 0.35rem 0.75rem;
+}
+
+.mensagem {
+  border-radius: 6px;
+  padding: 0.6rem 0.9rem;
+  margin-top: 0.75rem;
+}
+
+.mensagem[hidden] {
+  display: none;
+}
+
+.mensagem ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.mensagem-erro {
+  background: var(--erro-bg);
+  color: var(--erro-fg);
+}
+
+.mensagem-aviso {
+  background: var(--aviso-bg);
+  color: var(--aviso-fg);
+}
+
+.mensagem-ok {
+  background: var(--ok-bg);
+  color: var(--ok-fg);
+}
+
+.conferencia {
+  margin-top: 1rem;
+  font-size: 0.88rem;
+  color: var(--fg-muted);
+}
+
+.conferencia summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--fg);
+}
+
+.conferencia li {
+  margin: 0.3rem 0;
+}
+
+/* ===========================
+   Navegação e rodapé
+   =========================== */
+.navbar {
+  background-color: #005a9c;
+  padding: 0.5rem 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 760px;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+.navbar a.active {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+.rodape {
+  max-width: 760px;
+  margin: 0 auto 2rem;
+  padding: 0 1rem;
+  font-size: 0.82rem;
+  color: var(--fg-muted);
+  text-align: center;
+}
+
+/* ===========================
+   Celular
+   =========================== */
+@media (max-width: 600px) {
+  .container {
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0.5rem 1rem 1.5rem;
+  }
+
+  h1 {
+    font-size: 1.25rem;
+  }
+
+  pre.resultado {
+    font-size: 0.85rem;
+  }
+}
+
+/* ===========================
+   Impressão: só o bloco escolhido
+   =========================== */
+@media print {
+  body.imprimindo * {
+    visibility: hidden;
+  }
+
+  body.imprimindo .area-impressao,
+  body.imprimindo .area-impressao * {
+    visibility: visible;
+  }
+
+  body.imprimindo .area-impressao {
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 100%;
+    border: none;
+    background: #fff;
+    color: #000;
+    font-size: 11pt;
+  }
+}

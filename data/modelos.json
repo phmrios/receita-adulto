@@ -1,0 +1,5321 @@
+{
+  "Dipirona": {
+    "classe": "Analgésico simples",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicada em alergia à dipirona ou história de agranulocitose. Evitar na gestação, sobretudo no 3º trimestre.",
+    "modelos": [
+      {
+        "apresentacao": "500 mg comprimido",
+        "tipo": "necessario",
+        "quantidade": "20 comprimidos",
+        "uso": "Tome 1 comprimido por via oral em caso de dor ou febre, com intervalo mínimo de 6 horas entre as doses. Não ultrapasse 4 comprimidos em 24 horas.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "1 g comprimido",
+        "tipo": "necessario",
+        "quantidade": "10 comprimidos",
+        "uso": "Tome 1 comprimido por via oral em caso de dor ou febre, com intervalo mínimo de 6 horas entre as doses. Não ultrapasse 4 comprimidos em 24 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Paracetamol": {
+    "classe": "Analgésico simples",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Reduzir a dose ou evitar em hepatopatia, etilismo e desnutrição. Conferir outros produtos com paracetamol.",
+    "modelos": [
+      {
+        "apresentacao": "500 mg comprimido",
+        "tipo": "necessario",
+        "quantidade": "20 comprimidos",
+        "uso": "Tome 1 comprimido por via oral em caso de dor ou febre, com intervalo mínimo de 6 horas entre as doses. Não ultrapasse 4 comprimidos em 24 horas.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "750 mg comprimido",
+        "tipo": "necessario",
+        "quantidade": "20 comprimidos",
+        "uso": "Tome 1 comprimido por via oral em caso de dor ou febre, com intervalo mínimo de 6 horas entre as doses. Não ultrapasse 4 comprimidos em 24 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Tramadol": {
+    "classe": "Opioide",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Evitar em epilepsia. Risco de síndrome serotoninérgica com antidepressivos e de sedação com benzodiazepínicos. Ajustar em doença renal, hepática e idosos.",
+    "modelos": [
+      {
+        "apresentacao": "50 mg cápsula",
+        "tipo": "necessario",
+        "quantidade": "12 cápsulas",
+        "uso": "Tome 1 cápsula por via oral em caso de dor intensa, com intervalo mínimo de 6 horas entre as doses. Não ultrapasse 4 cápsulas em 24 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Ibuprofeno": {
+    "classe": "Anti-inflamatório",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em doença renal, úlcera ou sangramento digestivo, insuficiência cardíaca, uso de anticoagulante e gestação. Cautela em idosos.",
+    "modelos": [
+      {
+        "apresentacao": "400 mg comprimido",
+        "tipo": "necessario",
+        "quantidade": "15 comprimidos",
+        "uso": "Tome 1 comprimido por via oral em caso de dor ou febre, com intervalo mínimo de 8 horas entre as doses. Não ultrapasse 3 comprimidos em 24 horas. Tome após as refeições.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "600 mg comprimido",
+        "tipo": "necessario",
+        "quantidade": "15 comprimidos",
+        "uso": "Tome 1 comprimido por via oral em caso de dor, com intervalo mínimo de 8 horas entre as doses. Não ultrapasse 3 comprimidos em 24 horas. Tome após as refeições.",
+        "fonte": null
+      }
+    ]
+  },
+  "Cetoprofeno": {
+    "classe": "Anti-inflamatório",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em doença renal, úlcera ou sangramento digestivo, insuficiência cardíaca, uso de anticoagulante e gestação. Cautela em idosos.",
+    "modelos": [
+      {
+        "apresentacao": "50 mg cápsula",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 3,
+        "dias": 5,
+        "uso": "Tome 1 cápsula por via oral, a cada 8 horas, por {dias} dias. Tome após as refeições.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Diclofenaco": {
+    "classe": "Anti-inflamatório",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em doença renal, úlcera ou sangramento digestivo, insuficiência cardíaca, uso de anticoagulante e gestação. Cautela em idosos. Contraindicado em doença cardiovascular estabelecida.",
+    "modelos": [
+      {
+        "apresentacao": "50 mg comprimido (sódico)",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 5,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, por {dias} dias. Tome após as refeições.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Naproxeno": {
+    "classe": "Anti-inflamatório",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em doença renal, úlcera ou sangramento digestivo, insuficiência cardíaca, uso de anticoagulante e gestação. Cautela em idosos.",
+    "modelos": [
+      {
+        "apresentacao": "500 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 5,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, por {dias} dias. Tome após as refeições.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Celecoxibe": {
+    "classe": "Anti-inflamatório",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Evitar em doença renal, úlcera ou sangramento digestivo, insuficiência cardíaca, uso de anticoagulante e gestação. Cautela em idosos. Conferir alergia a sulfonamidas.",
+    "modelos": [
+      {
+        "apresentacao": "100 mg cápsula",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 2,
+        "dias": 7,
+        "uso": "Tome 1 cápsula por via oral, a cada 12 horas, por {dias} dias.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "200 mg cápsula",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 1,
+        "dias": 7,
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": null
+      }
+    ]
+  },
+  "Nimesulida": {
+    "classe": "Anti-inflamatório",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em doença renal, úlcera ou sangramento digestivo, insuficiência cardíaca, uso de anticoagulante e gestação. Cautela em idosos. Contraindicada em doença hepática.",
+    "modelos": [
+      {
+        "apresentacao": "100 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 5,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, por {dias} dias. Tome após as refeições.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Meloxicam": {
+    "classe": "Anti-inflamatório",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em doença renal, úlcera ou sangramento digestivo, insuficiência cardíaca, uso de anticoagulante e gestação. Cautela em idosos.",
+    "modelos": [
+      {
+        "apresentacao": "7,5 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 5,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, por {dias} dias. Tome após uma refeição.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "15 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 5,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, por {dias} dias. Tome após uma refeição.",
+        "fonte": null
+      }
+    ]
+  },
+  "Ciclobenzaprina": {
+    "classe": "Relaxante muscular",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Causa sonolência. Evitar em arritmia, insuficiência cardíaca, glaucoma, retenção urinária e idosos.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 3,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, a cada 8 horas, por {dias} dias.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite, por {dias} dias.",
+        "fonte": null
+      },
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite, por {dias} dias.",
+        "fonte": null
+      }
+    ]
+  },
+  "Prednisona": {
+    "classe": "Corticoide sistêmico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Pode elevar glicemia e pressão. Avaliar infecção ativa. Uso prolongado exige retirada gradual.",
+    "modelos": [
+      {
+        "apresentacao": "20 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 5,
+        "uso": "Tome 2 comprimidos por via oral, 1 vez ao dia, pela manhã, por {dias} dias. Tome após o café.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "20 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 5,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, pela manhã, por {dias} dias. Tome após o café.",
+        "fonte": null
+      }
+    ]
+  },
+  "Loratadina": {
+    "classe": "Anti-histamínico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Reduzir a frequência em doença hepática ou renal grave.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Desloratadina": {
+    "classe": "Anti-histamínico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Sedação menor que a dos anti-histamínicos antigos. Ajustar em doença renal.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Cetirizina": {
+    "classe": "Anti-histamínico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Sedação menor que a dos anti-histamínicos antigos. Ajustar em doença renal. Pode causar sonolência.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Fexofenadina": {
+    "classe": "Anti-histamínico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Sedação menor que a dos anti-histamínicos antigos. Ajustar em doença renal.",
+    "modelos": [
+      {
+        "apresentacao": "180 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Dexclorfeniramina": {
+    "classe": "Anti-histamínico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Causa sonolência. Evitar em idosos, glaucoma de ângulo fechado e retenção urinária.",
+    "modelos": [
+      {
+        "apresentacao": "2 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 4,
+        "dias": 5,
+        "uso": "Tome 1 comprimido por via oral, a cada 6 horas, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Hidroxizina": {
+    "classe": "Anti-histamínico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Causa sonolência. Evitar em idosos, glaucoma de ângulo fechado e retenção urinária. Risco de prolongar o QT. Contraindicada no início da gestação.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Prometazina": {
+    "classe": "Anti-histamínico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Causa sonolência. Evitar em idosos, glaucoma de ângulo fechado e retenção urinária.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 5,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Dimenidrinato": {
+    "classe": "Antivertiginoso",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Causa sonolência. Evitar em idosos, glaucoma de ângulo fechado e retenção urinária.",
+    "modelos": [
+      {
+        "apresentacao": "50 mg comprimido",
+        "tipo": "necessario",
+        "quantidade": "12 comprimidos",
+        "uso": "Tome 1 comprimido por via oral em caso de náusea, vômito ou enjoo de viagem, com intervalo mínimo de 6 horas entre as doses. Não ultrapasse 4 comprimidos em 24 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Meclizina": {
+    "classe": "Antivertiginoso",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Causa sonolência. Evitar em idosos, glaucoma de ângulo fechado e retenção urinária.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "necessario",
+        "quantidade": "4 comprimidos",
+        "uso": "Tome 1 comprimido por via oral 1 hora antes da viagem, em caso de enjoo de movimento, com intervalo mínimo de 24 horas entre as doses. Não ultrapasse 1 comprimido em 24 horas.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "necessario",
+        "quantidade": "15 comprimidos",
+        "uso": "Tome 1 comprimido por via oral em caso de tontura ou náusea, com intervalo mínimo de 8 horas entre as doses. Não ultrapasse 3 comprimidos em 24 horas.",
+        "fonte": null
+      }
+    ]
+  },
+  "Betaistina": {
+    "classe": "Antivertiginoso",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicada em feocromocitoma. Cautela em asma e úlcera péptica.",
+    "modelos": [
+      {
+        "apresentacao": "24 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 30,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, por {dias} dias.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "16 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 3,
+        "dias": 30,
+        "uso": "Tome 1 comprimido por via oral, a cada 8 horas, por {dias} dias.",
+        "fonte": null
+      }
+    ]
+  },
+  "Tiamina": {
+    "classe": "Vitamina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Se houver suspeita de encefalopatia de Wernicke, a via oral não é adequada.",
+    "modelos": [
+      {
+        "apresentacao": "300 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 30,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": null
+      }
+    ]
+  },
+  "Losartana": {
+    "classe": "Bloqueador do sistema renina-angiotensina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado na gestação. Monitorar potássio e creatinina.",
+    "modelos": [
+      {
+        "apresentacao": "50 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "50 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": null
+      }
+    ]
+  },
+  "Enalapril": {
+    "classe": "Bloqueador do sistema renina-angiotensina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado na gestação. Monitorar potássio e creatinina. Pode causar tosse e angioedema.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": null
+      },
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": null
+      },
+      {
+        "apresentacao": "20 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": null
+      }
+    ]
+  },
+  "Captopril": {
+    "classe": "Bloqueador do sistema renina-angiotensina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado na gestação. Monitorar potássio e creatinina. Pode causar tosse e angioedema.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, 1 hora antes das refeições.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Olmesartana": {
+    "classe": "Bloqueador do sistema renina-angiotensina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado na gestação. Monitorar potássio e creatinina.",
+    "modelos": [
+      {
+        "apresentacao": "20 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "40 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": null
+      }
+    ]
+  },
+  "Telmisartana": {
+    "classe": "Bloqueador do sistema renina-angiotensina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado na gestação. Monitorar potássio e creatinina.",
+    "modelos": [
+      {
+        "apresentacao": "40 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "80 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": null
+      }
+    ]
+  },
+  "Candesartana": {
+    "classe": "Bloqueador do sistema renina-angiotensina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado na gestação. Monitorar potássio e creatinina.",
+    "modelos": [
+      {
+        "apresentacao": "8 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1/2 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "8 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": null
+      },
+      {
+        "apresentacao": "16 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": null
+      }
+    ]
+  },
+  "Anlodipino": {
+    "classe": "Bloqueador de canal de cálcio",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Pode causar edema de membros inferiores.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": null
+      }
+    ]
+  },
+  "Hidroclorotiazida": {
+    "classe": "Diurético tiazídico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Monitorar sódio, potássio, ácido úrico e função renal.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, pela manhã.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Clortalidona": {
+    "classe": "Diurético tiazídico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Monitorar sódio, potássio, ácido úrico e função renal.",
+    "modelos": [
+      {
+        "apresentacao": "12,5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, pela manhã.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, pela manhã.",
+        "fonte": null
+      }
+    ]
+  },
+  "Indapamida": {
+    "classe": "Diurético tiazídico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Monitorar sódio, potássio, ácido úrico e função renal.",
+    "modelos": [
+      {
+        "apresentacao": "1,5 mg comprimido de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, pela manhã.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Furosemida": {
+    "classe": "Diurético de alça",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Monitorar volemia, potássio e função renal.",
+    "modelos": [
+      {
+        "apresentacao": "40 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, pela manhã.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Espironolactona": {
+    "classe": "Antagonista da aldosterona",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de hipercalemia, maior com bloqueador do sistema renina-angiotensina ou doença renal. Pode causar ginecomastia.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Carvedilol": {
+    "classe": "Betabloqueador",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não suspender de forma abrupta. Contraindicado em bradicardia importante e bloqueio AV avançado. Cautela em asma. Contraindicado em asma.",
+    "modelos": [
+      {
+        "apresentacao": "3,125 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, junto com alimentos.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "6,25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, junto com alimentos.",
+        "fonte": null
+      },
+      {
+        "apresentacao": "12,5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, junto com alimentos.",
+        "fonte": null
+      }
+    ]
+  },
+  "Metoprolol": {
+    "classe": "Betabloqueador",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não suspender de forma abrupta. Contraindicado em bradicardia importante e bloqueio AV avançado. Cautela em asma.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido de liberação prolongada (succinato)",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "50 mg comprimido de liberação prolongada (succinato)",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": null
+      }
+    ]
+  },
+  "Atenolol": {
+    "classe": "Betabloqueador",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não suspender de forma abrupta. Contraindicado em bradicardia importante e bloqueio AV avançado. Cautela em asma. Ajustar em doença renal. Evitar na gestação.",
+    "modelos": [
+      {
+        "apresentacao": "50 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": null
+      }
+    ]
+  },
+  "Bisoprolol": {
+    "classe": "Betabloqueador",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não suspender de forma abrupta. Contraindicado em bradicardia importante e bloqueio AV avançado. Cautela em asma.",
+    "modelos": [
+      {
+        "apresentacao": "1,25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "2,5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": null
+      },
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": null
+      }
+    ]
+  },
+  "Propranolol": {
+    "classe": "Betabloqueador",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não suspender de forma abrupta. Contraindicado em bradicardia importante e bloqueio AV avançado. Cautela em asma. Contraindicado em asma.",
+    "modelos": [
+      {
+        "apresentacao": "40 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Hidralazina": {
+    "classe": "Vasodilatador",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Pode causar taquicardia e cefaleia. Cautela em doença coronariana.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 8 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Clonidina": {
+    "classe": "Anti-hipertensivo central",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não suspender de forma abrupta: risco de hipertensão de rebote. Causa sonolência.",
+    "modelos": [
+      {
+        "apresentacao": "0,100 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Ácido acetilsalicílico": {
+    "classe": "Antiagregante",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Avaliar risco de sangramento, úlcera e alergia a anti-inflamatórios.",
+    "modelos": [
+      {
+        "apresentacao": "100 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, após o almoço.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Clopidogrel": {
+    "classe": "Antiagregante",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Avaliar risco de sangramento. Evitar associação com omeprazol e esomeprazol.",
+    "modelos": [
+      {
+        "apresentacao": "75 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Atorvastatina": {
+    "classe": "Estatina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicada na gestação e em doença hepática ativa. Orientar sobre dor muscular. Conferir interações.",
+    "modelos": [
+      {
+        "apresentacao": "40 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "80 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "20 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": null
+      }
+    ]
+  },
+  "Rosuvastatina": {
+    "classe": "Estatina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicada na gestação e em doença hepática ativa. Orientar sobre dor muscular. Conferir interações. Ajustar em doença renal grave.",
+    "modelos": [
+      {
+        "apresentacao": "20 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": null
+      }
+    ]
+  },
+  "Sinvastatina": {
+    "classe": "Estatina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicada na gestação e em doença hepática ativa. Orientar sobre dor muscular. Conferir interações. Máximo de 20 mg ao dia com anlodipino.",
+    "modelos": [
+      {
+        "apresentacao": "20 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "40 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite.",
+        "fonte": null
+      }
+    ]
+  },
+  "Ezetimiba": {
+    "classe": "Inibidor da absorção de colesterol",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em doença hepática moderada ou grave.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Rivaroxabana": {
+    "classe": "Anticoagulante",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Alto risco de sangramento. Ajustar conforme função renal, idade, peso e indicação. Conferir interações. Não suspender sem orientação.",
+    "modelos": [
+      {
+        "apresentacao": "20 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, junto com o jantar.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "15 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, junto com o jantar.",
+        "fonte": null
+      }
+    ]
+  },
+  "Apixabana": {
+    "classe": "Anticoagulante",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Alto risco de sangramento. Ajustar conforme função renal, idade, peso e indicação. Conferir interações. Não suspender sem orientação.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "2,5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Mononitrato de isossorbida": {
+    "classe": "Nitrato",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado com sildenafila, tadalafila e similares. Pode causar cefaleia e hipotensão.",
+    "modelos": [
+      {
+        "apresentacao": "60 mg comprimido de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, pela manhã.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "20 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 2 vezes ao dia, às 8 horas e às 15 horas.",
+        "fonte": null
+      }
+    ]
+  },
+  "Alopurinol": {
+    "classe": "Redutor de ácido úrico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Iniciar com dose baixa. Ajustar em doença renal. Suspender se houver lesão de pele. Interação grave com azatioprina e mercaptopurina.",
+    "modelos": [
+      {
+        "apresentacao": "100 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, após uma refeição.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Colchicina": {
+    "classe": "Antigotoso",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Ajustar em doença renal ou hepática. Interação grave com claritromicina e outros inibidores de CYP3A4/P-gp. Diarreia pode indicar toxicidade.",
+    "modelos": [
+      {
+        "apresentacao": "0,5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "0,5 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 5,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, por {dias} dias.",
+        "fonte": null
+      }
+    ]
+  },
+  "Omeprazol": {
+    "classe": "Inibidor da bomba de prótons",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Reavaliar a necessidade de uso prolongado. Evitar com clopidogrel.",
+    "modelos": [
+      {
+        "apresentacao": "20 mg cápsula",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 1,
+        "dias": 28,
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia, em jejum, 30 minutos antes do café, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Pantoprazol": {
+    "classe": "Inibidor da bomba de prótons",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Reavaliar a necessidade de uso prolongado.",
+    "modelos": [
+      {
+        "apresentacao": "40 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 56,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, em jejum, 30 minutos antes do café, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Esomeprazol": {
+    "classe": "Inibidor da bomba de prótons",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Reavaliar a necessidade de uso prolongado. Evitar com clopidogrel.",
+    "modelos": [
+      {
+        "apresentacao": "40 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 28,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, em jejum, 30 minutos antes do café, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Lansoprazol": {
+    "classe": "Inibidor da bomba de prótons",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Reavaliar a necessidade de uso prolongado.",
+    "modelos": [
+      {
+        "apresentacao": "30 mg cápsula",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 1,
+        "dias": 56,
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia, em jejum, 30 minutos antes do café, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Simeticona": {
+    "classe": "Antiflatulento",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "",
+    "modelos": [
+      {
+        "apresentacao": "125 mg cápsula",
+        "tipo": "necessario",
+        "quantidade": "15 cápsulas",
+        "uso": "Tome 1 cápsula por via oral em caso de gases ou distensão abdominal, com intervalo mínimo de 6 horas entre as doses. Não ultrapasse 4 cápsulas em 24 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Ondansetrona": {
+    "classe": "Antiemético",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de prolongar o QT. Pode causar constipação e cefaleia. Limitar a dose em doença hepática grave.",
+    "modelos": [
+      {
+        "apresentacao": "4 mg comprimido orodispersível",
+        "tipo": "necessario",
+        "quantidade": "10 comprimidos",
+        "uso": "Dissolva 1 comprimido sobre a língua em caso de náusea ou vômito, com intervalo mínimo de 8 horas entre as doses. Não ultrapasse 3 comprimidos em 24 horas.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "8 mg comprimido orodispersível",
+        "tipo": "necessario",
+        "quantidade": "10 comprimidos",
+        "uso": "Dissolva 1 comprimido sobre a língua em caso de náusea ou vômito, com intervalo mínimo de 8 horas entre as doses. Não ultrapasse 3 comprimidos em 24 horas.",
+        "fonte": null
+      }
+    ]
+  },
+  "Metoclopramida": {
+    "classe": "Antiemético",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de efeitos extrapiramidais. Evitar em doença de Parkinson e obstrução intestinal. Usar por no máximo 5 dias. Reduzir em doença renal.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "necessario",
+        "quantidade": "10 comprimidos",
+        "uso": "Tome 1 comprimido por via oral em caso de náusea ou vômito, com intervalo mínimo de 8 horas entre as doses. Não ultrapasse 3 comprimidos em 24 horas. Não use por mais de 5 dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Bromoprida": {
+    "classe": "Antiemético",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de efeitos extrapiramidais. Evitar em doença de Parkinson e obstrução intestinal.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg cápsula",
+        "tipo": "necessario",
+        "quantidade": "10 cápsulas",
+        "uso": "Tome 1 cápsula por via oral em caso de náusea ou vômito, com intervalo mínimo de 8 horas entre as doses. Não ultrapasse 3 cápsulas em 24 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Domperidona": {
+    "classe": "Antiemético",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de prolongar o QT. Evitar em cardiopatia, doença hepática e com inibidores de CYP3A4.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "necessario",
+        "quantidade": "10 comprimidos",
+        "uso": "Tome 1 comprimido por via oral, antes das refeições, em caso de náusea ou vômito, com intervalo mínimo de 8 horas entre as doses. Não ultrapasse 3 comprimidos em 24 horas. Não use por mais de 7 dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Butilbrometo de escopolamina": {
+    "classe": "Antiespasmódico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em glaucoma de ângulo fechado, retenção urinária, obstrução intestinal e taquiarritmia.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "necessario",
+        "quantidade": "15 comprimidos",
+        "uso": "Tome 1 comprimido por via oral em caso de cólica abdominal, com intervalo mínimo de 8 horas entre as doses. Não ultrapasse 3 comprimidos em 24 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Lactulose": {
+    "classe": "Laxante",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Excluir obstrução intestinal. Cautela em diabetes.",
+    "modelos": [
+      {
+        "apresentacao": "667 mg/mL xarope",
+        "tipo": "continuo",
+        "uso": "Tome 30 mL por via oral, a cada 12 horas. Ajuste a dose para ter 2 a 3 evacuações macias por dia.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "667 mg/mL xarope",
+        "tipo": "determinado",
+        "unidade": "mL",
+        "por_dia": 15,
+        "dias": 7,
+        "uso": "Tome 15 mL por via oral, 1 vez ao dia, por {dias} dias.",
+        "frasco_ml": 120,
+        "fonte": null
+      }
+    ]
+  },
+  "Bisacodil": {
+    "classe": "Laxante",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Excluir obstrução intestinal e abdome agudo. Não usar de rotina.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "necessario",
+        "quantidade": "5 comprimidos",
+        "uso": "Tome 1 comprimido por via oral, à noite, em caso de constipação, com intervalo mínimo de 24 horas entre as doses. Não ultrapasse 1 comprimido em 24 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Loperamida": {
+    "classe": "Antidiarreico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicada em diarreia com sangue ou febre alta e em suspeita de colite por antibiótico.",
+    "modelos": [
+      {
+        "apresentacao": "2 mg comprimido",
+        "tipo": "necessario",
+        "quantidade": "8 comprimidos",
+        "uso": "Tome 1 comprimido por via oral em caso de diarreia, com intervalo mínimo de 6 horas entre as doses. Não ultrapasse 4 comprimidos em 24 horas.",
+        "fonte": null
+      }
+    ]
+  },
+  "Racecadotrila": {
+    "classe": "Antidiarreico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em diarreia com sangue ou febre. Relatos de angioedema, com maior risco junto de inibidor da ECA.",
+    "modelos": [
+      {
+        "apresentacao": "100 mg cápsula",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 3,
+        "dias": 3,
+        "uso": "Tome 1 cápsula por via oral, a cada 8 horas, por {dias} dias.",
+        "fonte": null
+      }
+    ]
+  },
+  "Amoxicilina + clavulanato": {
+    "classe": "Penicilina",
+    "receituario": "antimicrobiano",
+    "revisado": true,
+    "alerta": "Contraindicada em alergia a penicilinas. Ajustar em doença renal.",
+    "modelos": [
+      {
+        "apresentacao": "875 mg + 125 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, no início das refeições, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Azitromicina": {
+    "classe": "Macrolídeo",
+    "receituario": "antimicrobiano",
+    "revisado": true,
+    "alerta": "Risco de prolongar o QT. Conferir interações.",
+    "modelos": [
+      {
+        "apresentacao": "500 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 3,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "500 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 5,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": null
+      }
+    ]
+  },
+  "Claritromicina": {
+    "classe": "Macrolídeo",
+    "receituario": "antimicrobiano",
+    "revisado": true,
+    "alerta": "Risco de prolongar o QT. Conferir interações. Interação grave com colchicina e sinvastatina.",
+    "modelos": [
+      {
+        "apresentacao": "500 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 14,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, por {dias} dias.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "500 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, por {dias} dias.",
+        "fonte": null
+      }
+    ]
+  },
+  "Ciprofloxacino": {
+    "classe": "Quinolona",
+    "receituario": "antimicrobiano",
+    "revisado": true,
+    "alerta": "Risco de tendinite, neuropatia, hipoglicemia, aneurisma de aorta e QT longo. Ajustar em doença renal. Evitar na gestação. Separar de antiácidos, ferro e cálcio.",
+    "modelos": [
+      {
+        "apresentacao": "500 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Levofloxacino": {
+    "classe": "Quinolona",
+    "receituario": "antimicrobiano",
+    "revisado": true,
+    "alerta": "Risco de tendinite, neuropatia, hipoglicemia, aneurisma de aorta e QT longo. Ajustar em doença renal. Evitar na gestação. Separar de antiácidos, ferro e cálcio.",
+    "modelos": [
+      {
+        "apresentacao": "750 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 5,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "500 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": null
+      }
+    ]
+  },
+  "Cefalexina": {
+    "classe": "Cefalosporina",
+    "receituario": "antimicrobiano",
+    "revisado": true,
+    "alerta": "Conferir alergia a betalactâmicos. Ajustar em doença renal.",
+    "modelos": [
+      {
+        "apresentacao": "500 mg cápsula",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 4,
+        "dias": 5,
+        "uso": "Tome 1 cápsula por via oral, a cada 6 horas, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Cefuroxima": {
+    "classe": "Cefalosporina",
+    "receituario": "antimicrobiano",
+    "revisado": true,
+    "alerta": "Conferir alergia a betalactâmicos. Ajustar em doença renal.",
+    "modelos": [
+      {
+        "apresentacao": "500 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 5,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, junto com alimentos, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Metronidazol": {
+    "classe": "Nitroimidazólico",
+    "receituario": "antimicrobiano",
+    "revisado": true,
+    "alerta": "Não consumir álcool durante o uso e até 3 dias depois. Potencializa a varfarina.",
+    "modelos": [
+      {
+        "apresentacao": "250 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 4,
+        "dias": 7,
+        "uso": "Tome 2 comprimidos por via oral, a cada 12 horas, por {dias} dias.",
+        "fonte": null
+      }
+    ]
+  },
+  "Secnidazol": {
+    "classe": "Nitroimidazólico",
+    "receituario": "antimicrobiano",
+    "revisado": true,
+    "alerta": "Não consumir álcool durante o uso e até 3 dias depois. Evitar no 1º trimestre da gestação.",
+    "modelos": [
+      {
+        "apresentacao": "1.000 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 1,
+        "uso": "Tome 2 comprimidos por via oral, em dose única, após uma refeição.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Clindamicina": {
+    "classe": "Lincosamida",
+    "receituario": "antimicrobiano",
+    "revisado": true,
+    "alerta": "Risco de colite por Clostridioides difficile.",
+    "modelos": [
+      {
+        "apresentacao": "300 mg cápsula",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 4,
+        "dias": 5,
+        "uso": "Tome 1 cápsula por via oral, a cada 6 horas, com um copo cheio de água, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Sulfametoxazol + trimetoprima": {
+    "classe": "Sulfonamida",
+    "receituario": "antimicrobiano",
+    "revisado": true,
+    "alerta": "Contraindicada em alergia a sulfas. Risco de hipercalemia. Ajustar em doença renal. Evitar na gestação. Potencializa a varfarina.",
+    "modelos": [
+      {
+        "apresentacao": "800 mg + 160 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 3,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, por {dias} dias.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "800 mg + 160 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, por {dias} dias.",
+        "fonte": null
+      }
+    ]
+  },
+  "Doxiciclina": {
+    "classe": "Tetraciclina",
+    "receituario": "antimicrobiano",
+    "revisado": true,
+    "alerta": "Contraindicada na gestação. Causa fotossensibilidade.",
+    "modelos": [
+      {
+        "apresentacao": "100 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, com um copo cheio de água, por {dias} dias. Não se deite por 30 minutos após a dose.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Nitrofurantoína": {
+    "classe": "Antisséptico urinário",
+    "receituario": "antimicrobiano",
+    "revisado": true,
+    "alerta": "Não usar em pielonefrite, doença renal importante ou final da gestação.",
+    "modelos": [
+      {
+        "apresentacao": "100 mg cápsula",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 4,
+        "dias": 7,
+        "uso": "Tome 1 cápsula por via oral, a cada 6 horas, junto com alimentos, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Fosfomicina": {
+    "classe": "Antisséptico urinário",
+    "receituario": "antimicrobiano",
+    "revisado": true,
+    "alerta": "Indicada para infecção urinária baixa não complicada.",
+    "modelos": [
+      {
+        "apresentacao": "3 g envelope (trometamol)",
+        "tipo": "determinado",
+        "unidade": "envelope",
+        "por_dia": 1,
+        "dias": 1,
+        "uso": "Dissolva 1 envelope em meio copo de água e tome por via oral, em dose única, à noite, após esvaziar a bexiga.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Fluconazol": {
+    "classe": "Antifúngico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar na gestação. Risco de prolongar o QT. Conferir interações.",
+    "modelos": [
+      {
+        "apresentacao": "150 mg cápsula",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 1,
+        "dias": 1,
+        "uso": "Tome 1 cápsula por via oral, em dose única.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Aciclovir": {
+    "classe": "Antiviral",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Ajustar em doença renal. Orientar hidratação.",
+    "modelos": [
+      {
+        "apresentacao": "400 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 3,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, a cada 8 horas, por {dias} dias.",
+        "fonte": null
+      },
+      {
+        "apresentacao": "400 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 10,
+        "dias": 7,
+        "uso": "Tome 2 comprimidos por via oral, 5 vezes ao dia, a cada 4 horas, com pausa durante a noite, por {dias} dias.",
+        "fonte": null
+      }
+    ]
+  },
+  "Valaciclovir": {
+    "classe": "Antiviral",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Ajustar em doença renal. Orientar hidratação.",
+    "modelos": [
+      {
+        "apresentacao": "500 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 6,
+        "dias": 7,
+        "uso": "Tome 2 comprimidos por via oral, a cada 8 horas, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Oseltamivir": {
+    "classe": "Antiviral",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Ajustar em doença renal. Maior benefício nas primeiras 48 horas.",
+    "modelos": [
+      {
+        "apresentacao": "75 mg cápsula",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 2,
+        "dias": 5,
+        "uso": "Tome 1 cápsula por via oral, a cada 12 horas, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Albendazol": {
+    "classe": "Antiparasitário",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado na gestação.",
+    "modelos": [
+      {
+        "apresentacao": "400 mg comprimido mastigável",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 1,
+        "uso": "Mastigue 1 comprimido por via oral, em dose única.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Metformina": {
+    "classe": "Biguanida",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicada com TFG menor que 30; reduzir entre 30 e 45. Suspender em doença aguda grave e conforme orientação em exame com contraste.",
+    "modelos": [
+      {
+        "apresentacao": "500 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 2 vezes ao dia, junto com o café da manhã e o jantar.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "500 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, junto com o jantar.",
+        "fonte": null
+      },
+      {
+        "apresentacao": "850 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 2 vezes ao dia, junto com o café da manhã e o jantar.",
+        "fonte": null
+      },
+      {
+        "apresentacao": "500 mg comprimido de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, junto com o jantar.",
+        "fonte": null
+      }
+    ]
+  },
+  "Dapagliflozina": {
+    "classe": "Inibidor de SGLT2",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de infecção genital, desidratação e cetoacidose com glicemia pouco elevada. Conferir TFG. Suspender antes de cirurgias.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Empagliflozina": {
+    "classe": "Inibidor de SGLT2",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de infecção genital, desidratação e cetoacidose com glicemia pouco elevada. Conferir TFG. Suspender antes de cirurgias.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": null
+      }
+    ]
+  },
+  "Gliclazida": {
+    "classe": "Sulfonilureia",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de hipoglicemia, maior em idosos e doença renal ou hepática.",
+    "modelos": [
+      {
+        "apresentacao": "30 mg comprimido de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, junto com o café da manhã.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "60 mg comprimido de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, junto com o café da manhã.",
+        "fonte": null
+      }
+    ]
+  },
+  "Sitagliptina": {
+    "classe": "Inibidor de DPP-4",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Ajustar em doença renal. Suspender se houver suspeita de pancreatite.",
+    "modelos": [
+      {
+        "apresentacao": "100 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Linagliptina": {
+    "classe": "Inibidor de DPP-4",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Suspender se houver suspeita de pancreatite.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Levotiroxina": {
+    "classe": "Hormônio tireoidiano",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Iniciar com dose baixa em idosos e cardiopatas. Separar 4 horas de ferro e cálcio.",
+    "modelos": [
+      {
+        "apresentacao": "25 mcg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, em jejum, 30 a 60 minutos antes do café da manhã.",
+        "fonte": null
+      },
+      {
+        "apresentacao": "50 mcg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, em jejum, 30 a 60 minutos antes do café da manhã.",
+        "fonte": null
+      },
+      {
+        "apresentacao": "75 mcg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, em jejum, 30 a 60 minutos antes do café da manhã.",
+        "fonte": null
+      },
+      {
+        "apresentacao": "100 mcg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, em jejum, 30 a 60 minutos antes do café da manhã.",
+        "fonte": null
+      }
+    ]
+  },
+  "Colecalciferol": {
+    "classe": "Vitamina D",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em hipercalcemia. Conferir nível de vitamina D.",
+    "modelos": [
+      {
+        "apresentacao": "1.000 UI cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "50.000 UI cápsula",
+        "tipo": "determinado",
+        "quantidade": "8 cápsulas",
+        "uso": "Tome 1 cápsula por via oral, 1 vez por semana, por 8 semanas (56 dias).",
+        "fonte": null
+      }
+    ]
+  },
+  "Alendronato": {
+    "classe": "Bifosfonato",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado em doença do esôfago, hipocalcemia e TFG menor que 35.",
+    "modelos": [
+      {
+        "apresentacao": "70 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez por semana, em jejum, com um copo cheio de água. Permaneça em pé ou sentado e sem comer por 30 minutos.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Fenofibrato": {
+    "classe": "Fibrato",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado em doença renal grave, hepática ou da vesícula. Risco muscular com estatina.",
+    "modelos": [
+      {
+        "apresentacao": "145 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "200 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia, junto com uma refeição.",
+        "fonte": null
+      }
+    ]
+  },
+  "Salbutamol": {
+    "classe": "Broncodilatador de curta ação",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Uso frequente indica controle inadequado. Pode causar tremor e taquicardia. Orientar técnica e espaçador.",
+    "modelos": [
+      {
+        "apresentacao": "100 mcg/jato aerossol",
+        "tipo": "necessario",
+        "quantidade": "1 frasco",
+        "uso": "Inale 2 jatos por via oral em caso de falta de ar ou chiado, com intervalo mínimo de 4 horas entre as doses. Não ultrapasse 8 jatos em 24 horas. Procure atendimento imediatamente se não houver melhora.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Montelucaste": {
+    "classe": "Antileucotrieno",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Alerta para alterações de humor, sono e comportamento.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Acetilcisteína": {
+    "classe": "Mucolítico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Cautela em asma e úlcera péptica.",
+    "modelos": [
+      {
+        "apresentacao": "600 mg envelope",
+        "tipo": "determinado",
+        "unidade": "envelope",
+        "por_dia": 1,
+        "dias": 5,
+        "uso": "Dissolva 1 envelope em um copo de água e tome por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Ambroxol": {
+    "classe": "Mucolítico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Suspender se houver lesão de pele. Cautela em úlcera péptica.",
+    "modelos": [
+      {
+        "apresentacao": "30 mg/5 mL xarope",
+        "tipo": "determinado",
+        "unidade": "mL",
+        "por_dia": 15,
+        "dias": 5,
+        "uso": "Tome 5 mL por via oral, a cada 8 horas, por {dias} dias.",
+        "frasco_ml": 120,
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Levodropropizina": {
+    "classe": "Antitussígeno",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em tosse com muita secreção.",
+    "modelos": [
+      {
+        "apresentacao": "30 mg/5 mL xarope",
+        "tipo": "determinado",
+        "unidade": "mL",
+        "por_dia": 30,
+        "dias": 5,
+        "uso": "Tome 10 mL por via oral, a cada 8 horas, por {dias} dias.",
+        "frasco_ml": 120,
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Sulfato ferroso": {
+    "classe": "Ferro oral",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Investigar a causa da anemia. Pode escurecer as fezes e causar constipação. Separar de antiácidos, cálcio e levotiroxina.",
+    "modelos": [
+      {
+        "apresentacao": "40 mg de ferro elementar comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 90,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, 1 hora antes do almoço, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Ácido fólico": {
+    "classe": "Vitamina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Excluir deficiência de vitamina B12 antes de tratar anemia megaloblástica.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 120,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Gabapentina": {
+    "classe": "Gabapentinoide",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Causa sonolência e tontura. Ajustar em doença renal. Risco de depressão respiratória com opioides. Não suspender de forma abrupta.",
+    "modelos": [
+      {
+        "apresentacao": "300 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral à noite no 1º dia, 1 cápsula a cada 12 horas no 2º dia e 1 cápsula a cada 8 horas a partir do 3º dia.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "300 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia, à noite.",
+        "fonte": null
+      },
+      {
+        "apresentacao": "300 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, a cada 8 horas.",
+        "fonte": null
+      }
+    ]
+  },
+  "Pregabalina": {
+    "classe": "Gabapentinoide",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Causa sonolência e tontura. Ajustar em doença renal. Risco de depressão respiratória com opioides. Não suspender de forma abrupta.",
+    "modelos": [
+      {
+        "apresentacao": "75 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "75 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia, à noite.",
+        "fonte": null
+      }
+    ]
+  },
+  "Amitriptilina": {
+    "classe": "Antidepressivo",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Evitar em arritmia, infarto recente, glaucoma, retenção urinária e idosos. Perigosa em superdosagem: avaliar risco de suicídio.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite.",
+        "fonte": null
+      }
+    ]
+  },
+  "Nortriptilina": {
+    "classe": "Antidepressivo",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Evitar em arritmia, infarto recente, glaucoma, retenção urinária e idosos. Perigosa em superdosagem: avaliar risco de suicídio.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia, à noite.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "25 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia, à noite.",
+        "fonte": null
+      }
+    ]
+  },
+  "Sertralina": {
+    "classe": "Antidepressivo",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Avaliar risco de suicídio e história de mania. Risco de síndrome serotoninérgica e de sangramento com anti-inflamatórios. Não suspender de forma abrupta.",
+    "modelos": [
+      {
+        "apresentacao": "50 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Escitalopram": {
+    "classe": "Antidepressivo",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Avaliar risco de suicídio e história de mania. Risco de síndrome serotoninérgica e de sangramento com anti-inflamatórios. Não suspender de forma abrupta. Prolonga o QT; máximo de 10 mg em idosos.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Citalopram": {
+    "classe": "Antidepressivo",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Avaliar risco de suicídio e história de mania. Risco de síndrome serotoninérgica e de sangramento com anti-inflamatórios. Não suspender de forma abrupta. Prolonga o QT; máximo de 20 mg em idosos.",
+    "modelos": [
+      {
+        "apresentacao": "20 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Fluoxetina": {
+    "classe": "Antidepressivo",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Avaliar risco de suicídio e história de mania. Risco de síndrome serotoninérgica e de sangramento com anti-inflamatórios. Não suspender de forma abrupta.",
+    "modelos": [
+      {
+        "apresentacao": "20 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia, pela manhã.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Paroxetina": {
+    "classe": "Antidepressivo",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Avaliar risco de suicídio e história de mania. Risco de síndrome serotoninérgica e de sangramento com anti-inflamatórios. Não suspender de forma abrupta. Evitar na gestação.",
+    "modelos": [
+      {
+        "apresentacao": "20 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, pela manhã.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Venlafaxina": {
+    "classe": "Antidepressivo",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Avaliar risco de suicídio e história de mania. Risco de síndrome serotoninérgica e de sangramento com anti-inflamatórios. Não suspender de forma abrupta. Pode elevar a pressão.",
+    "modelos": [
+      {
+        "apresentacao": "75 mg cápsula de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia, junto com o café da manhã.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Duloxetina": {
+    "classe": "Antidepressivo",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Avaliar risco de suicídio e história de mania. Risco de síndrome serotoninérgica e de sangramento com anti-inflamatórios. Não suspender de forma abrupta. Evitar em doença hepática e renal grave.",
+    "modelos": [
+      {
+        "apresentacao": "30 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia, do 1º ao 7º dia. A partir do 8º dia, tome 2 cápsulas, 1 vez ao dia.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "30 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia.",
+        "fonte": null
+      },
+      {
+        "apresentacao": "60 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia.",
+        "fonte": null
+      }
+    ]
+  },
+  "Mirtazapina": {
+    "classe": "Antidepressivo",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Causa sonolência e ganho de peso. Avaliar risco de suicídio e história de mania.",
+    "modelos": [
+      {
+        "apresentacao": "15 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "30 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite.",
+        "fonte": null
+      }
+    ]
+  },
+  "Trazodona": {
+    "classe": "Antidepressivo",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Causa sonolência e hipotensão postural. Risco de QT longo e priapismo.",
+    "modelos": [
+      {
+        "apresentacao": "50 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 8 horas, após as refeições.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "50 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite.",
+        "fonte": null
+      }
+    ]
+  },
+  "Bupropiona": {
+    "classe": "Antidepressivo",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Contraindicada em epilepsia, transtorno alimentar e abstinência de álcool ou benzodiazepínico.",
+    "modelos": [
+      {
+        "apresentacao": "150 mg comprimido de liberação prolongada (24 horas)",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, pela manhã.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Clonazepam": {
+    "classe": "Sedativo ou hipnótico",
+    "receituario": "notificacao_b",
+    "revisado": true,
+    "alerta": "Risco de dependência, quedas e depressão respiratória com opioides ou álcool. Evitar em idosos e apneia do sono. Usar pelo menor tempo possível.",
+    "modelos": [
+      {
+        "apresentacao": "0,5 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 14,
+        "uso": "Tome 1/2 comprimido por via oral, a cada 12 horas, por {dias} dias.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "0,5 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 14,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite, por {dias} dias.",
+        "fonte": null
+      }
+    ]
+  },
+  "Zolpidem": {
+    "classe": "Sedativo ou hipnótico",
+    "receituario": "notificacao_b",
+    "revisado": true,
+    "alerta": "Risco de dependência, quedas e depressão respiratória com opioides ou álcool. Evitar em idosos e apneia do sono. Usar pelo menor tempo possível. Risco de comportamentos complexos durante o sono. Preferir 5 mg em mulheres e idosos.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 14,
+        "uso": "Tome 1 comprimido por via oral, à noite, imediatamente antes de se deitar, por {dias} dias.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 14,
+        "uso": "Tome 1 comprimido por via oral, à noite, imediatamente antes de se deitar, por {dias} dias.",
+        "fonte": null
+      }
+    ]
+  },
+  "Quetiapina": {
+    "classe": "Antipsicótico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Causa sonolência, hipotensão e alterações metabólicas. Risco de QT longo. Maior mortalidade em idosos com demência.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite.",
+        "fonte": null
+      }
+    ]
+  },
+  "Levetiracetam": {
+    "classe": "Antiepiléptico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Ajustar em doença renal. Pode causar irritabilidade. Não suspender de forma abrupta.",
+    "modelos": [
+      {
+        "apresentacao": "500 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Sumatriptana": {
+    "classe": "Triptana",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicada em doença coronariana, AVC prévio e hipertensão não controlada. Não associar a ergotamina.",
+    "modelos": [
+      {
+        "apresentacao": "50 mg comprimido",
+        "tipo": "necessario",
+        "quantidade": "4 comprimidos",
+        "uso": "Tome 1 comprimido por via oral em caso de crise de enxaqueca, com intervalo mínimo de 2 horas entre as doses. Repita somente se houve melhora com a primeira dose. Não ultrapasse 4 comprimidos em 24 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Donepezila": {
+    "classe": "Anticolinesterásico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Pode causar bradicardia, síncope, náusea e perda de peso.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite.",
+        "fonte": "guia"
+      },
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite.",
+        "fonte": null
+      }
+    ]
+  },
+  "Tansulosina": {
+    "classe": "Alfabloqueador",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de hipotensão postural. Informar o oftalmologista antes de cirurgia de catarata.",
+    "modelos": [
+      {
+        "apresentacao": "0,4 mg cápsula de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia, após a mesma refeição.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Finasterida": {
+    "classe": "Inibidor da 5-alfa-redutase",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Reduz o PSA em cerca de metade. Gestantes não devem manusear comprimidos partidos.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Amoxicilina": {
+    "classe": "Penicilina",
+    "receituario": "antimicrobiano",
+    "revisado": true,
+    "alerta": "Contraindicada em alergia a penicilinas. Ajustar em doença renal.",
+    "modelos": [
+      {
+        "apresentacao": "500 mg cápsula",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 3,
+        "dias": 7,
+        "uso": "Tome 1 cápsula por via oral, a cada 8 horas, por {dias} dias.",
+        "fonte": null
+      },
+      {
+        "apresentacao": "875 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, por {dias} dias.",
+        "fonte": null
+      }
+    ]
+  },
+  "Sais para reidratação oral": {
+    "classe": "Reidratante oral",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não basta em desidratação grave ou choque. Cautela em insuficiência cardíaca ou renal.",
+    "modelos": [
+      {
+        "apresentacao": "pó para solução oral, envelope",
+        "tipo": "determinado",
+        "unidade": "envelope",
+        "por_dia": 1,
+        "dias": 3,
+        "uso": "Dissolva 1 envelope em 1 litro de água filtrada ou fervida, já fria, e tome por via oral, em pequenos volumes, após cada evacuação líquida, por {dias} dias. Prepare uma nova solução a cada 24 horas.",
+        "fonte": null
+      }
+    ]
+  },
+  "Nistatina": {
+    "classe": "Antifúngico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Para candidíase oral. Investigar imunossupressão se houver recorrência.",
+    "modelos": [
+      {
+        "apresentacao": "100.000 UI/mL suspensão oral",
+        "tipo": "determinado",
+        "unidade": "mL",
+        "por_dia": 20,
+        "dias": 7,
+        "uso": "Bocheche 5 mL pelo maior tempo possível e engula, a cada 6 horas, por {dias} dias.",
+        "frasco_ml": 50,
+        "fonte": null
+      }
+    ]
+  },
+  "Permetrina": {
+    "classe": "Escabicida",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Tratar os contatos ao mesmo tempo. A coceira pode durar semanas após a cura. Evitar olhos, boca e feridas.",
+    "modelos": [
+      {
+        "apresentacao": "5% loção",
+        "tipo": "determinado",
+        "quantidade": "2 frascos de 60 mL",
+        "uso": "Aplique a loção na pele, do pescoço aos pés, à noite, e lave após 8 a 14 horas. Faça 2 aplicações, com intervalo de 7 dias. Lave roupas e lençóis em água quente no dia de cada aplicação.",
+        "fonte": null
+      }
+    ]
+  },
+  "Miconazol": {
+    "classe": "Antifúngico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Pode potencializar a varfarina, inclusive por via vaginal. O creme vaginal pode danificar preservativos.",
+    "modelos": [
+      {
+        "apresentacao": "2% creme vaginal",
+        "tipo": "determinado",
+        "quantidade": "1 bisnaga com aplicadores",
+        "uso": "Aplique o conteúdo de 1 aplicador por via vaginal, 1 vez ao dia, ao deitar, por {dias} dias.",
+        "dias": 7,
+        "fonte": null
+      },
+      {
+        "apresentacao": "2% creme dermatológico",
+        "tipo": "determinado",
+        "quantidade": "1 bisnaga",
+        "uso": "Aplique uma camada fina sobre a lesão, a cada 12 horas, por {dias} dias.",
+        "dias": 14,
+        "fonte": null
+      }
+    ]
+  },
+  "Cetoconazol": {
+    "classe": "Antifúngico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Somente uso tópico: a via oral tem risco de lesão hepática grave.",
+    "modelos": [
+      {
+        "apresentacao": "2% creme dermatológico",
+        "tipo": "determinado",
+        "quantidade": "1 bisnaga",
+        "uso": "Aplique uma camada fina sobre a lesão, 1 vez ao dia, por {dias} dias.",
+        "dias": 14,
+        "fonte": null
+      },
+      {
+        "apresentacao": "2% xampu",
+        "tipo": "determinado",
+        "quantidade": "1 frasco",
+        "uso": "Aplique no couro cabeludo úmido, deixe agir por 5 minutos e enxágue, 2 vezes por semana, por 4 semanas (28 dias).",
+        "fonte": null
+      }
+    ]
+  },
+  "Norfloxacino": {
+    "classe": "Quinolona",
+    "receituario": "antimicrobiano",
+    "revisado": true,
+    "alerta": "Risco de tendinite, neuropatia, hipoglicemia, aneurisma de aorta e QT longo. Ajustar em doença renal. Evitar na gestação. Separar de antiácidos, ferro e cálcio. Não usar em pielonefrite.",
+    "modelos": [
+      {
+        "apresentacao": "400 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 3,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, 1 hora antes ou 2 horas após as refeições, por {dias} dias.",
+        "fonte": null
+      },
+      {
+        "apresentacao": "400 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, 1 hora antes ou 2 horas após as refeições, por {dias} dias.",
+        "fonte": null
+      }
+    ]
+  },
+  "Mupirocina": {
+    "classe": "Antibiótico tópico",
+    "receituario": "antimicrobiano",
+    "revisado": true,
+    "alerta": "Para lesões pequenas e localizadas. Evitar em feridas extensas e perto dos olhos.",
+    "modelos": [
+      {
+        "apresentacao": "2% pomada",
+        "tipo": "determinado",
+        "quantidade": "1 bisnaga",
+        "uso": "Aplique uma camada fina sobre a lesão, a cada 8 horas, por {dias} dias.",
+        "dias": 5,
+        "fonte": null
+      }
+    ]
+  },
+  "Codeína": {
+    "classe": "Opioide",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Evitar em epilepsia. Risco de síndrome serotoninérgica com antidepressivos e de sedação com benzodiazepínicos. Ajustar em doença renal, hepática e idosos. Evitar na lactação.",
+    "modelos": [
+      {
+        "apresentacao": "30 mg comprimido",
+        "tipo": "necessario",
+        "quantidade": "12 comprimidos",
+        "uso": "Tome 1 comprimido por via oral em caso de dor, com intervalo mínimo de 6 horas entre as doses. Não ultrapasse 4 comprimidos em 24 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Baclofeno": {
+    "classe": "Relaxante muscular",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Causa sonolência. Reduzir ou evitar em doença renal. Não suspender de forma abrupta.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1/2 comprimido por via oral, a cada 8 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Diazepam": {
+    "classe": "Sedativo ou hipnótico",
+    "receituario": "notificacao_b",
+    "revisado": true,
+    "alerta": "Risco de dependência, quedas e depressão respiratória com opioides ou álcool. Evitar em idosos e apneia do sono. Usar pelo menor tempo possível.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Lorazepam": {
+    "classe": "Sedativo ou hipnótico",
+    "receituario": "notificacao_b",
+    "revisado": true,
+    "alerta": "Risco de dependência, quedas e depressão respiratória com opioides ou álcool. Evitar em idosos e apneia do sono. Usar pelo menor tempo possível.",
+    "modelos": [
+      {
+        "apresentacao": "1 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Haloperidol": {
+    "classe": "Antipsicótico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Risco de sedação, efeitos extrapiramidais, QT longo e alterações metabólicas. Maior mortalidade em idosos com demência. Evitar em doença de Parkinson.",
+    "modelos": [
+      {
+        "apresentacao": "1 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Risperidona": {
+    "classe": "Antipsicótico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Risco de sedação, efeitos extrapiramidais, QT longo e alterações metabólicas. Maior mortalidade em idosos com demência.",
+    "modelos": [
+      {
+        "apresentacao": "1 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Olanzapina": {
+    "classe": "Antipsicótico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Risco de sedação, efeitos extrapiramidais, QT longo e alterações metabólicas. Maior mortalidade em idosos com demência.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Piridoxina": {
+    "classe": "Vitamina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Doses altas e prolongadas podem causar neuropatia.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Ácido ascórbico": {
+    "classe": "Vitamina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Cautela em cálculo renal e sobrecarga de ferro.",
+    "modelos": [
+      {
+        "apresentacao": "500 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 14,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Nebivolol": {
+    "classe": "Betabloqueador",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não suspender de forma abrupta. Contraindicado em bradicardia importante e bloqueio AV avançado. Cautela em asma.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Ramipril": {
+    "classe": "Bloqueador do sistema renina-angiotensina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado na gestação. Monitorar potássio e creatinina. Pode causar tosse e angioedema.",
+    "modelos": [
+      {
+        "apresentacao": "2,5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Perindopril": {
+    "classe": "Bloqueador do sistema renina-angiotensina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado na gestação. Monitorar potássio e creatinina. Pode causar tosse e angioedema.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido (arginina)",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, pela manhã, antes do café.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Sacubitril + valsartana": {
+    "classe": "Bloqueador do sistema renina-angiotensina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado na gestação. Monitorar potássio e creatinina. Contraindicado com inibidor da ECA: respeitar intervalo de 36 horas. Contraindicado se angioedema prévio.",
+    "modelos": [
+      {
+        "apresentacao": "24 mg + 26 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Nifedipino": {
+    "classe": "Bloqueador de canal de cálcio",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Pode causar edema e cefaleia. Engolir inteiro.",
+    "modelos": [
+      {
+        "apresentacao": "30 mg comprimido de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Diltiazem": {
+    "classe": "Bloqueador de canal de cálcio",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de bradicardia e bloqueio AV, sobretudo com betabloqueador. Contraindicado em insuficiência cardíaca com fração de ejeção reduzida.",
+    "modelos": [
+      {
+        "apresentacao": "120 mg cápsula de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Verapamil": {
+    "classe": "Bloqueador de canal de cálcio",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de bradicardia e bloqueio AV, sobretudo com betabloqueador. Contraindicado em insuficiência cardíaca com fração de ejeção reduzida.",
+    "modelos": [
+      {
+        "apresentacao": "120 mg comprimido de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, pela manhã.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Lercanidipino": {
+    "classe": "Bloqueador de canal de cálcio",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Pode causar edema. Conferir interações.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, pelo menos 15 minutos antes do café da manhã.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Felodipino": {
+    "classe": "Bloqueador de canal de cálcio",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Pode causar edema. Engolir inteiro.",
+    "modelos": [
+      {
+        "apresentacao": "2,5 mg comprimido de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, pela manhã.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Doxazosina": {
+    "classe": "Alfabloqueador",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de hipotensão postural. Informar o oftalmologista antes de cirurgia de catarata.",
+    "modelos": [
+      {
+        "apresentacao": "1 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Alfuzosina": {
+    "classe": "Alfabloqueador",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de hipotensão postural. Informar o oftalmologista antes de cirurgia de catarata.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, após a mesma refeição.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Silodosina": {
+    "classe": "Alfabloqueador",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de hipotensão postural. Informar o oftalmologista antes de cirurgia de catarata.",
+    "modelos": [
+      {
+        "apresentacao": "8 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia, junto com uma refeição.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Ticagrelor": {
+    "classe": "Antiagregante",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de sangramento e falta de ar. Dose de manutenção: não inclui o ataque. Associar AAS em dose baixa.",
+    "modelos": [
+      {
+        "apresentacao": "90 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Prasugrel": {
+    "classe": "Antiagregante",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado após AVC ou AIT. Evitar a partir de 75 anos ou com menos de 60 kg. Dose de manutenção: não inclui o ataque.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Dabigatrana": {
+    "classe": "Anticoagulante",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Alto risco de sangramento. Ajustar conforme função renal, idade, peso e indicação. Conferir interações. Não suspender sem orientação.",
+    "modelos": [
+      {
+        "apresentacao": "150 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula inteira por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Edoxabana": {
+    "classe": "Anticoagulante",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Alto risco de sangramento. Ajustar conforme função renal, idade, peso e indicação. Conferir interações. Não suspender sem orientação.",
+    "modelos": [
+      {
+        "apresentacao": "60 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Varfarina": {
+    "classe": "Anticoagulante",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Alto risco de sangramento. Ajustar pelo INR. Muitas interações. Contraindicada na gestação.",
+    "modelos": [
+      {
+        "apresentacao": "2,5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Amiodarona": {
+    "classe": "Antiarrítmico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Monitorar tireoide, fígado, pulmão e QT. Potencializa varfarina, digoxina e sinvastatina.",
+    "modelos": [
+      {
+        "apresentacao": "200 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Propafenona": {
+    "classe": "Antiarrítmico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicada em cardiopatia estrutural. Avaliar ECG.",
+    "modelos": [
+      {
+        "apresentacao": "150 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 8 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Digoxina": {
+    "classe": "Digitálico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Margem de segurança estreita. Ajustar à função renal e ao nível sérico. Corrigir potássio e magnésio.",
+    "modelos": [
+      {
+        "apresentacao": "0,25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1/2 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Ivabradina": {
+    "classe": "Redutor de frequência cardíaca",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Usar só em ritmo sinusal. Evitar com diltiazem e verapamil.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, junto com as refeições.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Carbonato de cálcio": {
+    "classe": "Quelante de fósforo",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Separar de outros medicamentos. Monitorar cálcio e fósforo.",
+    "modelos": [
+      {
+        "apresentacao": "500 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, junto com cada refeição principal, 3 vezes ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Sevelâmer": {
+    "classe": "Quelante de fósforo",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Separar de outros medicamentos. Monitorar cálcio e fósforo.",
+    "modelos": [
+      {
+        "apresentacao": "800 mg comprimido (carbonato)",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, junto com cada refeição principal, 3 vezes ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Calcitriol": {
+    "classe": "Vitamina D",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de hipercalcemia. Monitorar cálcio e fósforo.",
+    "modelos": [
+      {
+        "apresentacao": "0,25 mcg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Cloreto de potássio": {
+    "classe": "Reposição de potássio",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de hipercalemia, maior em doença renal e com bloqueador do sistema renina-angiotensina. Monitorar potássio. Pode lesar o esôfago: engolir inteiro.",
+    "modelos": [
+      {
+        "apresentacao": "600 mg comprimido de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, junto com alimentos e um copo de água.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Citrato de potássio": {
+    "classe": "Reposição de potássio",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de hipercalemia, maior em doença renal e com bloqueador do sistema renina-angiotensina. Monitorar potássio.",
+    "modelos": [
+      {
+        "apresentacao": "10 mEq comprimido de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, junto com cada refeição principal, 3 vezes ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Amilorida": {
+    "classe": "Diurético poupador de potássio",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de hipercalemia, maior em doença renal e com bloqueador do sistema renina-angiotensina. Monitorar potássio.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, junto com alimentos.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Finerenona": {
+    "classe": "Antagonista da aldosterona",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de hipercalemia, maior em doença renal e com bloqueador do sistema renina-angiotensina. Monitorar potássio.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Eplerenona": {
+    "classe": "Antagonista da aldosterona",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de hipercalemia, maior em doença renal e com bloqueador do sistema renina-angiotensina. Monitorar potássio.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Metildopa": {
+    "classe": "Anti-hipertensivo central",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Pode causar sonolência, lesão hepática e anemia hemolítica.",
+    "modelos": [
+      {
+        "apresentacao": "250 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Irbesartana": {
+    "classe": "Bloqueador do sistema renina-angiotensina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado na gestação. Monitorar potássio e creatinina.",
+    "modelos": [
+      {
+        "apresentacao": "150 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Lisinopril": {
+    "classe": "Bloqueador do sistema renina-angiotensina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado na gestação. Monitorar potássio e creatinina. Pode causar tosse e angioedema.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Febuxostate": {
+    "classe": "Redutor de ácido úrico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Avaliar risco cardiovascular. Interação grave com azatioprina e mercaptopurina.",
+    "modelos": [
+      {
+        "apresentacao": "40 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Rabeprazol": {
+    "classe": "Inibidor da bomba de prótons",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Reavaliar a necessidade de uso prolongado.",
+    "modelos": [
+      {
+        "apresentacao": "20 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 28,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Dexlansoprazol": {
+    "classe": "Inibidor da bomba de prótons",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Reavaliar a necessidade de uso prolongado.",
+    "modelos": [
+      {
+        "apresentacao": "60 mg cápsula",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 1,
+        "dias": 56,
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Vonoprazana": {
+    "classe": "Bloqueador ácido competitivo de potássio",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Reavaliar a necessidade de uso prolongado.",
+    "modelos": [
+      {
+        "apresentacao": "20 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 56,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Famotidina": {
+    "classe": "Antagonista H2",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Ajustar em doença renal.",
+    "modelos": [
+      {
+        "apresentacao": "20 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 42,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Mebeverina": {
+    "classe": "Antiespasmódico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Investigar sinais de alarme antes de tratar como intestino irritável.",
+    "modelos": [
+      {
+        "apresentacao": "200 mg cápsula de liberação prolongada",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 2,
+        "dias": 30,
+        "uso": "Tome 1 cápsula por via oral, 2 vezes ao dia, antes das refeições, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Trimebutina": {
+    "classe": "Antiespasmódico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Investigar sinais de alarme antes de tratar como intestino irritável.",
+    "modelos": [
+      {
+        "apresentacao": "200 mg cápsula",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 3,
+        "dias": 30,
+        "uso": "Tome 1 cápsula por via oral, 3 vezes ao dia, antes das refeições, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Brometo de otilônio": {
+    "classe": "Antiespasmódico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Investigar sinais de alarme antes de tratar como intestino irritável.",
+    "modelos": [
+      {
+        "apresentacao": "40 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 3,
+        "dias": 30,
+        "uso": "Tome 1 comprimido por via oral, 3 vezes ao dia, antes das refeições, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Brometo de pinavério": {
+    "classe": "Antiespasmódico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Investigar sinais de alarme antes de tratar como intestino irritável. Pode irritar o esôfago: não se deitar logo após.",
+    "modelos": [
+      {
+        "apresentacao": "50 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 3,
+        "dias": 30,
+        "uso": "Tome 1 comprimido por via oral, 3 vezes ao dia, junto com as refeições e um copo de água, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Macrogol": {
+    "classe": "Laxante",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Excluir obstrução intestinal.",
+    "modelos": [
+      {
+        "apresentacao": "17 g pó, envelope",
+        "tipo": "determinado",
+        "unidade": "envelope",
+        "por_dia": 1,
+        "dias": 14,
+        "uso": "Dissolva 1 envelope em um copo de água e tome por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Psyllium": {
+    "classe": "Laxante",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Excluir obstrução intestinal. Evitar em disfagia.",
+    "modelos": [
+      {
+        "apresentacao": "3,4 g pó, envelope",
+        "tipo": "determinado",
+        "unidade": "envelope",
+        "por_dia": 1,
+        "dias": 14,
+        "uso": "Dissolva 1 envelope em um copo cheio de água (240 mL) e tome por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Prucaloprida": {
+    "classe": "Laxante",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Excluir obstrução intestinal. Reduzir em idosos e doença renal grave.",
+    "modelos": [
+      {
+        "apresentacao": "2 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Docusato de sódio": {
+    "classe": "Laxante",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Excluir obstrução intestinal. Não combinar com óleo mineral.",
+    "modelos": [
+      {
+        "apresentacao": "100 mg cápsula",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 2,
+        "dias": 7,
+        "uso": "Tome 1 cápsula por via oral, a cada 12 horas, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Senosídeos": {
+    "classe": "Laxante",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Excluir obstrução intestinal.",
+    "modelos": [
+      {
+        "apresentacao": "8,6 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Glicerol": {
+    "classe": "Laxante",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Excluir obstrução intestinal.",
+    "modelos": [
+      {
+        "apresentacao": "2 g supositório adulto",
+        "tipo": "necessario",
+        "quantidade": "5 supositórios",
+        "uso": "Aplique 1 supositório por via retal em caso de constipação, com intervalo mínimo de 24 horas entre as doses. Não ultrapasse 1 supositório em 24 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Saccharomyces boulardii": {
+    "classe": "Probiótico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado em imunossupressão, cateter venoso central e doença crítica.",
+    "modelos": [
+      {
+        "apresentacao": "200 mg cápsula",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 2,
+        "dias": 5,
+        "uso": "Tome 1 cápsula por via oral, a cada 12 horas, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Rifaximina": {
+    "classe": "Antibiótico intestinal",
+    "receituario": "antimicrobiano",
+    "revisado": true,
+    "alerta": "Usar com lactulose na encefalopatia hepática.",
+    "modelos": [
+      {
+        "apresentacao": "550 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Mesalazina": {
+    "classe": "Aminossalicilato",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Monitorar função renal. Engolir inteiro.",
+    "modelos": [
+      {
+        "apresentacao": "1,2 g comprimido de liberação prolongada",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 56,
+        "uso": "Tome 2 comprimidos por via oral, 1 vez ao dia, junto com alimentos, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Sulfassalazina": {
+    "classe": "Aminossalicilato",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicada em alergia a sulfas ou salicilatos. Monitorar hemograma e fígado.",
+    "modelos": [
+      {
+        "apresentacao": "500 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 2 comprimidos por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Itraconazol": {
+    "classe": "Antifúngico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado em insuficiência cardíaca e na gestação. Hepatotóxico. Muitas interações graves.",
+    "modelos": [
+      {
+        "apresentacao": "100 mg cápsula",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 2,
+        "dias": 90,
+        "uso": "Tome 2 cápsulas por via oral, 1 vez ao dia, após uma refeição, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Glibenclamida": {
+    "classe": "Sulfonilureia",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de hipoglicemia, maior em idosos e doença renal ou hepática. Evitar em idosos e doença renal.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1/2 comprimido por via oral, 1 vez ao dia, junto com o café da manhã.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Glimepirida": {
+    "classe": "Sulfonilureia",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de hipoglicemia, maior em idosos e doença renal ou hepática.",
+    "modelos": [
+      {
+        "apresentacao": "1 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, junto com o café da manhã.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Vildagliptina": {
+    "classe": "Inibidor de DPP-4",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Suspender se houver suspeita de pancreatite. Monitorar fígado. Ajustar em doença renal.",
+    "modelos": [
+      {
+        "apresentacao": "50 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Saxagliptina": {
+    "classe": "Inibidor de DPP-4",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Suspender se houver suspeita de pancreatite. Evitar em insuficiência cardíaca. Ajustar em doença renal.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Alogliptina": {
+    "classe": "Inibidor de DPP-4",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Suspender se houver suspeita de pancreatite. Cautela em insuficiência cardíaca. Ajustar em doença renal.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Pioglitazona": {
+    "classe": "Glitazona",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicada em insuficiência cardíaca sintomática. Risco de edema e fratura.",
+    "modelos": [
+      {
+        "apresentacao": "15 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Acarbose": {
+    "classe": "Inibidor de alfa-glicosidase",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Causa gases e diarreia. Evitar em doença intestinal.",
+    "modelos": [
+      {
+        "apresentacao": "50 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1/2 comprimido por via oral, 3 vezes ao dia, no início de cada refeição principal.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Repaglinida": {
+    "classe": "Glinida",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de hipoglicemia, maior em idosos e doença renal ou hepática. Contraindicada com genfibrozila.",
+    "modelos": [
+      {
+        "apresentacao": "0,5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 3 vezes ao dia, até 30 minutos antes das refeições. Não tome a dose se não for comer.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Semaglutida": {
+    "classe": "Agonista de GLP-1",
+    "receituario": "retencao",
+    "revisado": true,
+    "alerta": "Evitar em história de pancreatite, carcinoma medular de tireoide ou NEM 2. Risco de hipoglicemia com insulina ou sulfonilureia.",
+    "modelos": [
+      {
+        "apresentacao": "0,25 mg e 0,5 mg/dose caneta",
+        "tipo": "continuo",
+        "uso": "Aplique 0,25 mg por via subcutânea, 1 vez por semana, nas primeiras 4 semanas. Depois, aplique 0,5 mg, 1 vez por semana.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Liraglutida": {
+    "classe": "Agonista de GLP-1",
+    "receituario": "retencao",
+    "revisado": true,
+    "alerta": "Evitar em história de pancreatite, carcinoma medular de tireoide ou NEM 2. Risco de hipoglicemia com insulina ou sulfonilureia.",
+    "modelos": [
+      {
+        "apresentacao": "6 mg/mL caneta",
+        "tipo": "continuo",
+        "uso": "Aplique 0,6 mg por via subcutânea, 1 vez ao dia, do 1º ao 7º dia. A partir do 8º dia, aplique 1,2 mg, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Dulaglutida": {
+    "classe": "Agonista de GLP-1",
+    "receituario": "retencao",
+    "revisado": true,
+    "alerta": "Evitar em história de pancreatite, carcinoma medular de tireoide ou NEM 2. Risco de hipoglicemia com insulina ou sulfonilureia.",
+    "modelos": [
+      {
+        "apresentacao": "0,75 mg/dose caneta",
+        "tipo": "continuo",
+        "uso": "Aplique 0,75 mg por via subcutânea, 1 vez por semana.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Tirzepatida": {
+    "classe": "Agonista de GLP-1",
+    "receituario": "retencao",
+    "revisado": true,
+    "alerta": "Evitar em história de pancreatite, carcinoma medular de tireoide ou NEM 2. Risco de hipoglicemia com insulina ou sulfonilureia.",
+    "modelos": [
+      {
+        "apresentacao": "2,5 mg e 5 mg/dose caneta",
+        "tipo": "continuo",
+        "uso": "Aplique 2,5 mg por via subcutânea, 1 vez por semana, nas primeiras 4 semanas. Depois, aplique 5 mg, 1 vez por semana.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Insulina NPH": {
+    "classe": "Insulina basal",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Exemplo de início em diabetes tipo 2: individualizar. Risco de hipoglicemia. Orientar técnica, rodízio e tratamento da hipoglicemia.",
+    "modelos": [
+      {
+        "apresentacao": "100 UI/mL",
+        "tipo": "continuo",
+        "uso": "Aplique 10 unidades por via subcutânea, 1 vez ao dia, ao deitar.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Insulina glargina": {
+    "classe": "Insulina basal",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Exemplo de início em diabetes tipo 2: individualizar. Risco de hipoglicemia. Orientar técnica, rodízio e tratamento da hipoglicemia.",
+    "modelos": [
+      {
+        "apresentacao": "100 UI/mL",
+        "tipo": "continuo",
+        "uso": "Aplique 10 unidades por via subcutânea, 1 vez ao dia, sempre no mesmo horário.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Insulina degludeca": {
+    "classe": "Insulina basal",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Exemplo de início em diabetes tipo 2: individualizar. Risco de hipoglicemia. Orientar técnica, rodízio e tratamento da hipoglicemia.",
+    "modelos": [
+      {
+        "apresentacao": "100 UI/mL",
+        "tipo": "continuo",
+        "uso": "Aplique 10 unidades por via subcutânea, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Insulina detemir": {
+    "classe": "Insulina basal",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Exemplo de início em diabetes tipo 2: individualizar. Risco de hipoglicemia. Orientar técnica, rodízio e tratamento da hipoglicemia.",
+    "modelos": [
+      {
+        "apresentacao": "100 UI/mL",
+        "tipo": "continuo",
+        "uso": "Aplique 10 unidades por via subcutânea, 1 vez ao dia, à noite.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Insulina regular": {
+    "classe": "Insulina prandial",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Exemplo de início em diabetes tipo 2: individualizar. Risco de hipoglicemia. Orientar técnica, rodízio e tratamento da hipoglicemia.",
+    "modelos": [
+      {
+        "apresentacao": "100 UI/mL",
+        "tipo": "continuo",
+        "uso": "Aplique 4 unidades por via subcutânea, 1 vez ao dia, 30 minutos antes da maior refeição. Não aplique se não for comer.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Insulina lispro": {
+    "classe": "Insulina prandial",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Exemplo de início em diabetes tipo 2: individualizar. Risco de hipoglicemia. Orientar técnica, rodízio e tratamento da hipoglicemia.",
+    "modelos": [
+      {
+        "apresentacao": "100 UI/mL",
+        "tipo": "continuo",
+        "uso": "Aplique 4 unidades por via subcutânea, 1 vez ao dia, até 15 minutos antes da maior refeição. Não aplique se não for comer.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Insulina asparte": {
+    "classe": "Insulina prandial",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Exemplo de início em diabetes tipo 2: individualizar. Risco de hipoglicemia. Orientar técnica, rodízio e tratamento da hipoglicemia.",
+    "modelos": [
+      {
+        "apresentacao": "100 UI/mL",
+        "tipo": "continuo",
+        "uso": "Aplique 4 unidades por via subcutânea, 1 vez ao dia, 5 a 10 minutos antes da maior refeição. Não aplique se não for comer.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Insulina glulisina": {
+    "classe": "Insulina prandial",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Exemplo de início em diabetes tipo 2: individualizar. Risco de hipoglicemia. Orientar técnica, rodízio e tratamento da hipoglicemia.",
+    "modelos": [
+      {
+        "apresentacao": "100 UI/mL",
+        "tipo": "continuo",
+        "uso": "Aplique 4 unidades por via subcutânea, 1 vez ao dia, até 15 minutos antes da maior refeição. Não aplique se não for comer.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Metimazol": {
+    "classe": "Antitireoidiano",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Febre ou dor de garganta: suspender e colher hemograma com urgência. Evitar no 1º trimestre da gestação.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Risedronato": {
+    "classe": "Bifosfonato",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado em doença do esôfago, hipocalcemia e TFG menor que 35.",
+    "modelos": [
+      {
+        "apresentacao": "35 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez por semana, em jejum, com um copo cheio de água. Permaneça em pé ou sentado e sem comer por 30 minutos.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Ibandronato": {
+    "classe": "Bifosfonato",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado em doença do esôfago, hipocalcemia e TFG menor que 35.",
+    "modelos": [
+      {
+        "apresentacao": "150 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez por mês, em jejum, com um copo cheio de água. Permaneça em pé ou sentado e sem comer por 60 minutos.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Raloxifeno": {
+    "classe": "Modulador do receptor de estrogênio",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado em trombose prévia. Só para mulheres na pós-menopausa.",
+    "modelos": [
+      {
+        "apresentacao": "60 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Cabergolina": {
+    "classe": "Agonista dopaminérgico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em valvopatia. Pode causar hipotensão e compulsões.",
+    "modelos": [
+      {
+        "apresentacao": "0,5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1/2 comprimido por via oral, 2 vezes por semana.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Fludrocortisona": {
+    "classe": "Mineralocorticoide",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Usar com glicocorticoide. Monitorar pressão, edema e potássio.",
+    "modelos": [
+      {
+        "apresentacao": "0,1 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, pela manhã.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Orlistate": {
+    "classe": "Inibidor da absorção de gordura",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Causa fezes gordurosas. Reduz a absorção de vitaminas. Evitar em má absorção e colestase.",
+    "modelos": [
+      {
+        "apresentacao": "120 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 3 vezes ao dia, junto com as refeições que contenham gordura.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Sibutramina": {
+    "classe": "Anorexígeno",
+    "receituario": "notificacao_b2",
+    "revisado": true,
+    "alerta": "Contraindicada em doença cardiovascular e hipertensão não controlada. Monitorar pressão e frequência cardíaca.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia, pela manhã.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Ciprofibrato": {
+    "classe": "Fibrato",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco muscular com estatina. Evitar em doença renal ou hepática grave.",
+    "modelos": [
+      {
+        "apresentacao": "100 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Budesonida": {
+    "classe": "Corticoide inalatório",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não serve para alívio imediato. Orientar a técnica.",
+    "modelos": [
+      {
+        "apresentacao": "200 mcg/dose pó inalatório",
+        "tipo": "continuo",
+        "uso": "Inale 1 dose por via oral, a cada 12 horas. Enxágue a boca após o uso.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Beclometasona": {
+    "classe": "Corticoide inalatório",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não serve para alívio imediato. Orientar a técnica.",
+    "modelos": [
+      {
+        "apresentacao": "250 mcg/jato aerossol",
+        "tipo": "continuo",
+        "uso": "Inale 1 jato por via oral, a cada 12 horas. Enxágue a boca após o uso.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Fluticasona": {
+    "classe": "Corticoide inalatório",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não serve para alívio imediato. Orientar a técnica.",
+    "modelos": [
+      {
+        "apresentacao": "250 mcg/dose pó inalatório",
+        "tipo": "continuo",
+        "uso": "Inale 1 dose por via oral, a cada 12 horas. Enxágue a boca após o uso.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Ciclesonida": {
+    "classe": "Corticoide inalatório",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não serve para alívio imediato. Orientar a técnica.",
+    "modelos": [
+      {
+        "apresentacao": "160 mcg/jato aerossol",
+        "tipo": "continuo",
+        "uso": "Inale 1 jato por via oral, 1 vez ao dia. Enxágue a boca após o uso.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Mometasona": {
+    "classe": "Corticoide nasal",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Orientar a técnica. Pode causar sangramento nasal.",
+    "modelos": [
+      {
+        "apresentacao": "50 mcg/jato spray nasal",
+        "tipo": "continuo",
+        "uso": "Aplique 2 jatos em cada narina, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Formoterol": {
+    "classe": "Broncodilatador beta-2 de longa ação",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não usar isolado na asma. Não serve para alívio imediato. Pode causar taquicardia.",
+    "modelos": [
+      {
+        "apresentacao": "12 mcg cápsula inalatória",
+        "tipo": "continuo",
+        "uso": "Inale o conteúdo de 1 cápsula por via oral, a cada 12 horas, com o dispositivo próprio. Não engula a cápsula.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Indacaterol": {
+    "classe": "Broncodilatador beta-2 de longa ação",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não usar isolado na asma. Não serve para alívio imediato. Pode causar taquicardia.",
+    "modelos": [
+      {
+        "apresentacao": "150 mcg cápsula inalatória",
+        "tipo": "continuo",
+        "uso": "Inale o conteúdo de 1 cápsula por via oral, 1 vez ao dia, com o dispositivo próprio. Não engula a cápsula.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Salmeterol": {
+    "classe": "Broncodilatador beta-2 de longa ação",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não usar isolado na asma. Não serve para alívio imediato. Pode causar taquicardia.",
+    "modelos": [
+      {
+        "apresentacao": "50 mcg/dose pó inalatório",
+        "tipo": "continuo",
+        "uso": "Inale 1 dose por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Olodaterol": {
+    "classe": "Broncodilatador beta-2 de longa ação",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não usar isolado na asma. Não serve para alívio imediato. Pode causar taquicardia.",
+    "modelos": [
+      {
+        "apresentacao": "2,5 mcg/jato névoa",
+        "tipo": "continuo",
+        "uso": "Inale 2 jatos por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Tiotrópio": {
+    "classe": "Broncodilatador anticolinérgico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não serve para alívio imediato. Cautela em glaucoma e retenção urinária.",
+    "modelos": [
+      {
+        "apresentacao": "18 mcg cápsula inalatória",
+        "tipo": "continuo",
+        "uso": "Inale o conteúdo de 1 cápsula por via oral, em 2 inspirações, 1 vez ao dia, com o dispositivo próprio. Não engula a cápsula.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Glicopirrônio": {
+    "classe": "Broncodilatador anticolinérgico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não serve para alívio imediato. Cautela em glaucoma e retenção urinária.",
+    "modelos": [
+      {
+        "apresentacao": "50 mcg cápsula inalatória",
+        "tipo": "continuo",
+        "uso": "Inale o conteúdo de 1 cápsula por via oral, 1 vez ao dia, com o dispositivo próprio. Não engula a cápsula.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Umeclidínio": {
+    "classe": "Broncodilatador anticolinérgico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não serve para alívio imediato. Cautela em glaucoma e retenção urinária.",
+    "modelos": [
+      {
+        "apresentacao": "62,5 mcg/dose pó inalatório",
+        "tipo": "continuo",
+        "uso": "Inale 1 dose por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Aclidínio": {
+    "classe": "Broncodilatador anticolinérgico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não serve para alívio imediato. Cautela em glaucoma e retenção urinária.",
+    "modelos": [
+      {
+        "apresentacao": "400 mcg/dose pó inalatório",
+        "tipo": "continuo",
+        "uso": "Inale 1 dose por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Roflumilaste": {
+    "classe": "Inibidor de PDE4",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Pode causar diarreia, perda de peso e alterações do humor. Evitar em doença hepática moderada ou grave.",
+    "modelos": [
+      {
+        "apresentacao": "500 mcg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Bromexina": {
+    "classe": "Mucolítico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Cautela em úlcera péptica. Suspender se houver lesão de pele.",
+    "modelos": [
+      {
+        "apresentacao": "1,6 mg/mL xarope",
+        "tipo": "determinado",
+        "unidade": "mL",
+        "por_dia": 15,
+        "dias": 5,
+        "uso": "Tome 5 mL por via oral, a cada 8 horas, por {dias} dias.",
+        "frasco_ml": 120,
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Carbocisteína": {
+    "classe": "Mucolítico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicada em úlcera péptica ativa.",
+    "modelos": [
+      {
+        "apresentacao": "50 mg/mL xarope",
+        "tipo": "determinado",
+        "unidade": "mL",
+        "por_dia": 30,
+        "dias": 5,
+        "uso": "Tome 10 mL por via oral, a cada 8 horas, por {dias} dias.",
+        "frasco_ml": 100,
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Dropropizina": {
+    "classe": "Antitussígeno",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Pode causar sonolência. Evitar em tosse com muita secreção.",
+    "modelos": [
+      {
+        "apresentacao": "3 mg/mL xarope",
+        "tipo": "determinado",
+        "unidade": "mL",
+        "por_dia": 40,
+        "dias": 5,
+        "uso": "Tome 10 mL por via oral, a cada 6 horas, por {dias} dias.",
+        "frasco_ml": 120,
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Cloperastina": {
+    "classe": "Antitussígeno",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Pode causar sonolência. Evitar em tosse com muita secreção.",
+    "modelos": [
+      {
+        "apresentacao": "2 mg/mL xarope",
+        "tipo": "determinado",
+        "unidade": "mL",
+        "por_dia": 30,
+        "dias": 5,
+        "uso": "Tome 10 mL por via oral, a cada 8 horas, por {dias} dias.",
+        "frasco_ml": 120,
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Ferripolimaltose": {
+    "classe": "Ferro oral",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Investigar a causa da anemia. Pode escurecer as fezes e causar constipação. Separar de antiácidos, cálcio e levotiroxina.",
+    "modelos": [
+      {
+        "apresentacao": "100 mg de ferro comprimido mastigável",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 90,
+        "uso": "Mastigue 1 comprimido por via oral, 1 vez ao dia, junto com uma refeição, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Cianocobalamina": {
+    "classe": "Vitamina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Com sintomas neurológicos, a via oral não é adequada.",
+    "modelos": [
+      {
+        "apresentacao": "1.000 mcg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Carbamazepina": {
+    "classe": "Antiepiléptico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Não suspender de forma abrupta. Pode piorar o humor. Conferir interações, contracepção e gestação. Monitorar sódio e hemograma. Risco de reação cutânea grave.",
+    "modelos": [
+      {
+        "apresentacao": "200 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Oxcarbazepina": {
+    "classe": "Antiepiléptico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Não suspender de forma abrupta. Pode piorar o humor. Conferir interações, contracepção e gestação. Monitorar sódio.",
+    "modelos": [
+      {
+        "apresentacao": "300 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Fenitoína": {
+    "classe": "Antiepiléptico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Não suspender de forma abrupta. Pode piorar o humor. Conferir interações, contracepção e gestação. Ajustar por nível sérico e albumina.",
+    "modelos": [
+      {
+        "apresentacao": "100 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, a cada 8 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Fenobarbital": {
+    "classe": "Antiepiléptico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Não suspender de forma abrupta. Pode piorar o humor. Conferir interações, contracepção e gestação. Causa sedação e dependência.",
+    "modelos": [
+      {
+        "apresentacao": "100 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Brivaracetam": {
+    "classe": "Antiepiléptico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Não suspender de forma abrupta. Pode piorar o humor. Conferir interações, contracepção e gestação.",
+    "modelos": [
+      {
+        "apresentacao": "50 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Lamotrigina": {
+    "classe": "Antiepiléptico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Não suspender de forma abrupta. Pode piorar o humor. Conferir interações, contracepção e gestação. Lesão de pele: suspender e avaliar de imediato. Esquema não válido com valproato ou indutores enzimáticos.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "determinado",
+        "quantidade": "42 comprimidos",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, por 14 dias. Depois, tome 2 comprimidos, 1 vez ao dia, por 14 dias. Retorne antes do fim para ajustar a dose.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Topiramato": {
+    "classe": "Antiepiléptico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Não suspender de forma abrupta. Pode piorar o humor. Conferir interações, contracepção e gestação. Contraindicado na gestação para enxaqueca. Risco de glaucoma e cálculo renal.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral à noite na 1ª semana, 1 comprimido a cada 12 horas na 2ª semana, 1 comprimido pela manhã e 2 à noite na 3ª semana e 2 comprimidos a cada 12 horas a partir da 4ª semana.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Lacosamida": {
+    "classe": "Antiepiléptico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Não suspender de forma abrupta. Pode piorar o humor. Conferir interações, contracepção e gestação. Avaliar ECG se houver doença de condução.",
+    "modelos": [
+      {
+        "apresentacao": "50 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, do 1º ao 7º dia. A partir do 8º dia, tome 2 comprimidos, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Levodopa + benserazida": {
+    "classe": "Antiparkinsoniano",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Pode causar náusea, hipotensão e discinesia. Não suspender de forma abrupta.",
+    "modelos": [
+      {
+        "apresentacao": "100 mg + 25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1/2 comprimido por via oral, 3 vezes ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Pramipexol": {
+    "classe": "Antiparkinsoniano",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Pode causar sono súbito, alucinação e compulsões. Ajustar em doença renal.",
+    "modelos": [
+      {
+        "apresentacao": "0,125 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 3,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, a cada 8 horas, por {dias} dias. Retorne para ajustar a dose.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Amantadina": {
+    "classe": "Antiparkinsoniano",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Ajustar em doença renal. Pode causar confusão e alucinação.",
+    "modelos": [
+      {
+        "apresentacao": "100 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, pela manhã.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Rasagilina": {
+    "classe": "Antiparkinsoniano",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Risco de síndrome serotoninérgica com antidepressivos e opioides.",
+    "modelos": [
+      {
+        "apresentacao": "1 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Selegilina": {
+    "classe": "Antiparkinsoniano",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Risco de síndrome serotoninérgica com antidepressivos e opioides.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 2 vezes ao dia, no café da manhã e no almoço.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Biperideno": {
+    "classe": "Antiparkinsoniano",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Evitar em idosos, glaucoma e retenção urinária.",
+    "modelos": [
+      {
+        "apresentacao": "2 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1/2 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Tizanidina": {
+    "classe": "Relaxante muscular",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicada com ciprofloxacino e fluvoxamina. Causa sonolência e hipotensão.",
+    "modelos": [
+      {
+        "apresentacao": "2 mg comprimido",
+        "tipo": "necessario",
+        "quantidade": "15 comprimidos",
+        "uso": "Tome 1 comprimido por via oral em caso de espasmo muscular, com intervalo mínimo de 6 horas entre as doses. Não ultrapasse 3 comprimidos em 24 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Naratriptana": {
+    "classe": "Triptana",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicada em doença coronariana, AVC prévio e hipertensão não controlada. Não associar a ergotamina. Não combinar com outro triptano em 24 horas.",
+    "modelos": [
+      {
+        "apresentacao": "2,5 mg comprimido",
+        "tipo": "necessario",
+        "quantidade": "4 comprimidos",
+        "uso": "Tome 1 comprimido por via oral em caso de crise de enxaqueca, com intervalo mínimo de 4 horas entre as doses. Repita somente se a dor voltar após melhora. Não ultrapasse 2 comprimidos em 24 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Rizatriptana": {
+    "classe": "Triptana",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicada em doença coronariana, AVC prévio e hipertensão não controlada. Não associar a ergotamina. Não combinar com outro triptano em 24 horas. Reduzir a dose com propranolol.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "necessario",
+        "quantidade": "4 comprimidos",
+        "uso": "Tome 1 comprimido por via oral em caso de crise de enxaqueca, com intervalo mínimo de 2 horas entre as doses. Repita somente se a dor voltar após melhora. Não ultrapasse 2 comprimidos em 24 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Zolmitriptana": {
+    "classe": "Triptana",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicada em doença coronariana, AVC prévio e hipertensão não controlada. Não associar a ergotamina. Não combinar com outro triptano em 24 horas.",
+    "modelos": [
+      {
+        "apresentacao": "2,5 mg comprimido",
+        "tipo": "necessario",
+        "quantidade": "4 comprimidos",
+        "uso": "Tome 1 comprimido por via oral em caso de crise de enxaqueca, com intervalo mínimo de 2 horas entre as doses. Repita somente se a dor voltar após melhora. Não ultrapasse 4 comprimidos em 24 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Flunarizina": {
+    "classe": "Profilático de enxaqueca",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicada em depressão e parkinsonismo. Causa sonolência e ganho de peso.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Hidroxicloroquina": {
+    "classe": "Antimalárico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Não exceder 5 mg/kg/dia de peso real: abaixo de 80 kg, reduzir a dose. Acompanhar retina e QT.",
+    "modelos": [
+      {
+        "apresentacao": "400 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Etoricoxibe": {
+    "classe": "Anti-inflamatório",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Evitar em doença renal, úlcera ou sangramento digestivo, insuficiência cardíaca, uso de anticoagulante e gestação. Cautela em idosos. Contraindicado em hipertensão não controlada e doença cardiovascular.",
+    "modelos": [
+      {
+        "apresentacao": "30 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Piroxicam": {
+    "classe": "Anti-inflamatório",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em doença renal, úlcera ou sangramento digestivo, insuficiência cardíaca, uso de anticoagulante e gestação. Cautela em idosos. Alto risco gastrointestinal.",
+    "modelos": [
+      {
+        "apresentacao": "20 mg cápsula",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 1,
+        "dias": 5,
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia, por {dias} dias. Tome após uma refeição.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Tenoxicam": {
+    "classe": "Anti-inflamatório",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em doença renal, úlcera ou sangramento digestivo, insuficiência cardíaca, uso de anticoagulante e gestação. Cautela em idosos.",
+    "modelos": [
+      {
+        "apresentacao": "20 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 5,
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, por {dias} dias. Tome após uma refeição.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Aceclofenaco": {
+    "classe": "Anti-inflamatório",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em doença renal, úlcera ou sangramento digestivo, insuficiência cardíaca, uso de anticoagulante e gestação. Cautela em idosos.",
+    "modelos": [
+      {
+        "apresentacao": "100 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 5,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, por {dias} dias. Tome após as refeições.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Ácido mefenâmico": {
+    "classe": "Anti-inflamatório",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em doença renal, úlcera ou sangramento digestivo, insuficiência cardíaca, uso de anticoagulante e gestação. Cautela em idosos.",
+    "modelos": [
+      {
+        "apresentacao": "500 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 3,
+        "dias": 5,
+        "uso": "Tome 1 comprimido por via oral, a cada 8 horas, por {dias} dias. Tome após as refeições.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Lornoxicam": {
+    "classe": "Anti-inflamatório",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em doença renal, úlcera ou sangramento digestivo, insuficiência cardíaca, uso de anticoagulante e gestação. Cautela em idosos.",
+    "modelos": [
+      {
+        "apresentacao": "8 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 5,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, por {dias} dias. Tome após as refeições.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Cetorolaco": {
+    "classe": "Anti-inflamatório",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em doença renal, úlcera ou sangramento digestivo, insuficiência cardíaca, uso de anticoagulante e gestação. Cautela em idosos. Não usar a partir de 65 anos nem com outro anti-inflamatório. Máximo de 5 dias, somadas todas as vias.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido sublingual",
+        "tipo": "necessario",
+        "quantidade": "10 comprimidos",
+        "uso": "Coloque 1 comprimido sob a língua em caso de dor intensa, com intervalo mínimo de 6 horas entre as doses. Não ultrapasse 4 comprimidos em 24 horas. Não use por mais de 5 dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Capsaicina": {
+    "classe": "Analgésico tópico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Causa ardor no início. Usar só em pele íntegra.",
+    "modelos": [
+      {
+        "apresentacao": "0,025% creme",
+        "tipo": "continuo",
+        "uso": "Aplique uma camada fina no local da dor, 3 vezes ao dia. Lave as mãos após o uso e evite contato com os olhos.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Diacereína": {
+    "classe": "Antiartrósico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Suspender se houver diarreia. Evitar a partir de 65 anos e em doença hepática.",
+    "modelos": [
+      {
+        "apresentacao": "50 mg cápsula",
+        "tipo": "determinado",
+        "unidade": "cápsula",
+        "por_dia": 1,
+        "dias": 28,
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Glicosamina": {
+    "classe": "Antiartrósico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Benefício incerto. Cautela em alergia a crustáceos e uso de varfarina.",
+    "modelos": [
+      {
+        "apresentacao": "1.500 mg envelope (sulfato)",
+        "tipo": "continuo",
+        "uso": "Dissolva 1 envelope em um copo de água e tome por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Condroitina": {
+    "classe": "Antiartrósico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Benefício incerto. Cautela com varfarina.",
+    "modelos": [
+      {
+        "apresentacao": "400 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Rivastigmina": {
+    "classe": "Anticolinesterásico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Pode causar bradicardia, náusea e perda de peso. Usar só 1 adesivo por vez.",
+    "modelos": [
+      {
+        "apresentacao": "4,6 mg/24 h adesivo",
+        "tipo": "continuo",
+        "uso": "Aplique 1 adesivo na pele limpa e seca, 1 vez ao dia. Retire o adesivo anterior antes de cada troca e mude o local.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Galantamina": {
+    "classe": "Anticolinesterásico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Pode causar bradicardia, náusea e perda de peso.",
+    "modelos": [
+      {
+        "apresentacao": "8 mg cápsula de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia, pela manhã, junto com alimentos.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Memantina": {
+    "classe": "Antagonista NMDA",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Ajustar em doença renal. Pode causar tontura e confusão.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1/2 comprimido por via oral, 1 vez ao dia, na 1ª semana, 1/2 comprimido a cada 12 horas na 2ª semana, 1 comprimido pela manhã e 1/2 à noite na 3ª semana e 1 comprimido a cada 12 horas a partir da 4ª semana.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Buspirona": {
+    "classe": "Ansiolítico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Risco de síndrome serotoninérgica com antidepressivos. Não trata abstinência de benzodiazepínico.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 8 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Vortioxetina": {
+    "classe": "Antidepressivo",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Avaliar risco de suicídio e história de mania. Risco de síndrome serotoninérgica e de sangramento com anti-inflamatórios. Não suspender de forma abrupta.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Agomelatina": {
+    "classe": "Antidepressivo",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Exigir testes hepáticos antes e durante o uso. Contraindicada em doença hepática e com fluvoxamina ou ciprofloxacino. Evitar a partir de 75 anos.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, ao deitar.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Dutasterida": {
+    "classe": "Inibidor da 5-alfa-redutase",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Reduz o PSA em cerca de metade. Gestantes não devem manusear as cápsulas.",
+    "modelos": [
+      {
+        "apresentacao": "0,5 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Mirabegrona": {
+    "classe": "Agonista beta-3",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Monitorar pressão. Contraindicada em hipertensão grave não controlada.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Solifenacina": {
+    "classe": "Anticolinérgico vesical",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em retenção urinária, glaucoma de ângulo fechado e idosos com déficit cognitivo.",
+    "modelos": [
+      {
+        "apresentacao": "5 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Darifenacina": {
+    "classe": "Anticolinérgico vesical",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em retenção urinária, glaucoma de ângulo fechado e idosos com déficit cognitivo.",
+    "modelos": [
+      {
+        "apresentacao": "7,5 mg comprimido de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Tolterodina": {
+    "classe": "Anticolinérgico vesical",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em retenção urinária, glaucoma de ângulo fechado e idosos com déficit cognitivo.",
+    "modelos": [
+      {
+        "apresentacao": "4 mg cápsula de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Citrato de cálcio": {
+    "classe": "Suplemento de cálcio",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Separar da levotiroxina por 4 horas. Cautela em cálculo renal e hipercalcemia.",
+    "modelos": [
+      {
+        "apresentacao": "250 mg de cálcio elementar comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Ergocalciferol": {
+    "classe": "Vitamina D",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em hipercalcemia. Conferir nível de vitamina D.",
+    "modelos": [
+      {
+        "apresentacao": "50.000 UI cápsula",
+        "tipo": "determinado",
+        "quantidade": "8 cápsulas",
+        "uso": "Tome 1 cápsula por via oral, 1 vez por semana, por 8 semanas (56 dias).",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Latanoprosta": {
+    "classe": "Análogo de prostaglandina ocular",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Pode escurecer a íris e alongar os cílios.",
+    "modelos": [
+      {
+        "apresentacao": "0,005% colírio",
+        "tipo": "continuo",
+        "uso": "Pingue 1 gota em cada olho afetado, 1 vez ao dia, à noite.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Bimatoprosta": {
+    "classe": "Análogo de prostaglandina ocular",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Pode escurecer a íris e alongar os cílios.",
+    "modelos": [
+      {
+        "apresentacao": "0,01% colírio",
+        "tipo": "continuo",
+        "uso": "Pingue 1 gota em cada olho afetado, 1 vez ao dia, à noite.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Travoprosta": {
+    "classe": "Análogo de prostaglandina ocular",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Pode escurecer a íris e alongar os cílios.",
+    "modelos": [
+      {
+        "apresentacao": "0,004% colírio",
+        "tipo": "continuo",
+        "uso": "Pingue 1 gota em cada olho afetado, 1 vez ao dia, à noite.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Timolol": {
+    "classe": "Betabloqueador ocular",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Evitar em asma, bradicardia e bloqueio AV.",
+    "modelos": [
+      {
+        "apresentacao": "0,25% colírio",
+        "tipo": "continuo",
+        "uso": "Pingue 1 gota em cada olho afetado, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Brimonidina": {
+    "classe": "Alfa-agonista ocular",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Pode causar sonolência e boca seca.",
+    "modelos": [
+      {
+        "apresentacao": "0,2% colírio",
+        "tipo": "continuo",
+        "uso": "Pingue 1 gota em cada olho afetado, a cada 8 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Dorzolamida": {
+    "classe": "Inibidor da anidrase carbônica ocular",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Cautela em alergia a sulfas.",
+    "modelos": [
+      {
+        "apresentacao": "2% colírio",
+        "tipo": "continuo",
+        "uso": "Pingue 1 gota em cada olho afetado, a cada 8 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Brinzolamida": {
+    "classe": "Inibidor da anidrase carbônica ocular",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Cautela em alergia a sulfas. Agitar antes de usar.",
+    "modelos": [
+      {
+        "apresentacao": "1% colírio",
+        "tipo": "continuo",
+        "uso": "Pingue 1 gota em cada olho afetado, a cada 8 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Carmelose sódica": {
+    "classe": "Lubrificante ocular",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "",
+    "modelos": [
+      {
+        "apresentacao": "0,5% colírio",
+        "tipo": "continuo",
+        "uso": "Pingue 1 gota em cada olho afetado, até 4 vezes ao dia, conforme o desconforto.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Hipromelose": {
+    "classe": "Lubrificante ocular",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "",
+    "modelos": [
+      {
+        "apresentacao": "0,3% colírio",
+        "tipo": "continuo",
+        "uso": "Pingue 1 gota em cada olho afetado, até 4 vezes ao dia, conforme o desconforto.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Diosmina + hesperidina": {
+    "classe": "Venotônico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "",
+    "modelos": [
+      {
+        "apresentacao": "450 mg + 50 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, junto com alimentos.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Cilostazol": {
+    "classe": "Vasodilatador periférico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicado em insuficiência cardíaca. Risco de sangramento com antiagregantes.",
+    "modelos": [
+      {
+        "apresentacao": "100 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, 30 minutos antes ou 2 horas após as refeições.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Pentoxifilina": {
+    "classe": "Vasodilatador periférico",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Risco de sangramento. Evitar após hemorragia cerebral ou retiniana recente.",
+    "modelos": [
+      {
+        "apresentacao": "400 mg comprimido de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 8 horas, junto com as refeições.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Pravastatina": {
+    "classe": "Estatina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicada na gestação e em doença hepática ativa. Orientar sobre dor muscular. Conferir interações.",
+    "modelos": [
+      {
+        "apresentacao": "40 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Pitavastatina": {
+    "classe": "Estatina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Contraindicada na gestação e em doença hepática ativa. Orientar sobre dor muscular. Conferir interações.",
+    "modelos": [
+      {
+        "apresentacao": "2 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Carbonato de lítio": {
+    "classe": "Estabilizador de humor",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Margem de segurança estreita. Dosar litemia. Toxicidade maior com anti-inflamatórios, diuréticos, inibidores da ECA e desidratação. Monitorar rim, tireoide e cálcio.",
+    "modelos": [
+      {
+        "apresentacao": "300 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Desvenlafaxina": {
+    "classe": "Antidepressivo",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Avaliar risco de suicídio e história de mania. Risco de síndrome serotoninérgica e de sangramento com anti-inflamatórios. Não suspender de forma abrupta. Pode elevar a pressão.",
+    "modelos": [
+      {
+        "apresentacao": "50 mg comprimido de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Fluvoxamina": {
+    "classe": "Antidepressivo",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Avaliar risco de suicídio e história de mania. Risco de síndrome serotoninérgica e de sangramento com anti-inflamatórios. Não suspender de forma abrupta. Muitas interações: contraindicada com tizanidina.",
+    "modelos": [
+      {
+        "apresentacao": "50 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Clomipramina": {
+    "classe": "Antidepressivo",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Evitar em arritmia, infarto recente, glaucoma, retenção urinária e idosos. Perigosa em superdosagem: avaliar risco de suicídio.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Imipramina": {
+    "classe": "Antidepressivo",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Evitar em arritmia, infarto recente, glaucoma, retenção urinária e idosos. Perigosa em superdosagem: avaliar risco de suicídio.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 8 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Moclobemida": {
+    "classe": "Antidepressivo",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Inibidor da MAO: não associar a outros antidepressivos, triptanos, tramadol ou meperidina.",
+    "modelos": [
+      {
+        "apresentacao": "150 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, após as refeições.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Aripiprazol": {
+    "classe": "Antipsicótico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Risco de sedação, efeitos extrapiramidais, QT longo e alterações metabólicas. Maior mortalidade em idosos com demência.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Paliperidona": {
+    "classe": "Antipsicótico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Risco de sedação, efeitos extrapiramidais, QT longo e alterações metabólicas. Maior mortalidade em idosos com demência. Ajustar em doença renal.",
+    "modelos": [
+      {
+        "apresentacao": "6 mg comprimido de liberação prolongada",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido inteiro por via oral, 1 vez ao dia, pela manhã.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Lurasidona": {
+    "classe": "Antipsicótico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Risco de sedação, efeitos extrapiramidais, QT longo e alterações metabólicas. Maior mortalidade em idosos com demência.",
+    "modelos": [
+      {
+        "apresentacao": "40 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, junto com uma refeição completa.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Ziprasidona": {
+    "classe": "Antipsicótico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Risco de sedação, efeitos extrapiramidais, QT longo e alterações metabólicas. Maior mortalidade em idosos com demência. Contraindicada com QT longo.",
+    "modelos": [
+      {
+        "apresentacao": "20 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, a cada 12 horas, junto com uma refeição completa.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Amissulprida": {
+    "classe": "Antipsicótico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Risco de sedação, efeitos extrapiramidais, QT longo e alterações metabólicas. Maior mortalidade em idosos com demência. Ajustar em doença renal.",
+    "modelos": [
+      {
+        "apresentacao": "200 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Sulpirida": {
+    "classe": "Antipsicótico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Risco de sedação, efeitos extrapiramidais, QT longo e alterações metabólicas. Maior mortalidade em idosos com demência. Ajustar em doença renal.",
+    "modelos": [
+      {
+        "apresentacao": "200 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Clorpromazina": {
+    "classe": "Antipsicótico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Risco de sedação, efeitos extrapiramidais, QT longo e alterações metabólicas. Maior mortalidade em idosos com demência. Risco de hipotensão.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, a cada 8 horas.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Levomepromazina": {
+    "classe": "Antipsicótico",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Risco de sedação, efeitos extrapiramidais, QT longo e alterações metabólicas. Maior mortalidade em idosos com demência. Risco de hipotensão.",
+    "modelos": [
+      {
+        "apresentacao": "25 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, à noite.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Alprazolam": {
+    "classe": "Sedativo ou hipnótico",
+    "receituario": "notificacao_b",
+    "revisado": true,
+    "alerta": "Risco de dependência, quedas e depressão respiratória com opioides ou álcool. Evitar em idosos e apneia do sono. Usar pelo menor tempo possível.",
+    "modelos": [
+      {
+        "apresentacao": "0,25 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 3,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, a cada 8 horas, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Cloxazolam": {
+    "classe": "Sedativo ou hipnótico",
+    "receituario": "notificacao_b",
+    "revisado": true,
+    "alerta": "Risco de dependência, quedas e depressão respiratória com opioides ou álcool. Evitar em idosos e apneia do sono. Usar pelo menor tempo possível.",
+    "modelos": [
+      {
+        "apresentacao": "1 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 2,
+        "dias": 7,
+        "uso": "Tome 1 comprimido por via oral, a cada 12 horas, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Bromazepam": {
+    "classe": "Sedativo ou hipnótico",
+    "receituario": "notificacao_b",
+    "revisado": true,
+    "alerta": "Risco de dependência, quedas e depressão respiratória com opioides ou álcool. Evitar em idosos e apneia do sono. Usar pelo menor tempo possível.",
+    "modelos": [
+      {
+        "apresentacao": "3 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 7,
+        "uso": "Tome 1/2 comprimido por via oral, a cada 12 horas, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Eszopiclona": {
+    "classe": "Sedativo ou hipnótico",
+    "receituario": "notificacao_b",
+    "revisado": true,
+    "alerta": "Risco de dependência, quedas e depressão respiratória com opioides ou álcool. Evitar em idosos e apneia do sono. Usar pelo menor tempo possível. Risco de comportamentos complexos durante o sono.",
+    "modelos": [
+      {
+        "apresentacao": "1 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 14,
+        "uso": "Tome 1 comprimido por via oral, à noite, imediatamente antes de se deitar, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Zopiclona": {
+    "classe": "Sedativo ou hipnótico",
+    "receituario": "notificacao_b",
+    "revisado": true,
+    "alerta": "Risco de dependência, quedas e depressão respiratória com opioides ou álcool. Evitar em idosos e apneia do sono. Usar pelo menor tempo possível. Risco de comportamentos complexos durante o sono.",
+    "modelos": [
+      {
+        "apresentacao": "7,5 mg comprimido",
+        "tipo": "determinado",
+        "unidade": "comprimido",
+        "por_dia": 1,
+        "dias": 14,
+        "uso": "Tome 1 comprimido por via oral, à noite, imediatamente antes de se deitar, por {dias} dias.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Metilfenidato": {
+    "classe": "Psicoestimulante",
+    "receituario": "notificacao_a",
+    "revisado": true,
+    "alerta": "Avaliar risco cardiovascular, pressão, frequência cardíaca, abuso e história de psicose.",
+    "modelos": [
+      {
+        "apresentacao": "10 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1/2 comprimido por via oral, 2 vezes ao dia, no café da manhã e no almoço.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Lisdexanfetamina": {
+    "classe": "Psicoestimulante",
+    "receituario": "notificacao_a",
+    "revisado": true,
+    "alerta": "Avaliar risco cardiovascular, pressão, frequência cardíaca, abuso e história de psicose.",
+    "modelos": [
+      {
+        "apresentacao": "30 mg cápsula",
+        "tipo": "continuo",
+        "uso": "Tome 1 cápsula por via oral, 1 vez ao dia, pela manhã.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Modafinila": {
+    "classe": "Psicoestimulante",
+    "receituario": "notificacao_a",
+    "revisado": true,
+    "alerta": "Reduz a eficácia de contraceptivos hormonais. Suspender se houver lesão de pele.",
+    "modelos": [
+      {
+        "apresentacao": "200 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia, pela manhã.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Naltrexona": {
+    "classe": "Antagonista opioide",
+    "receituario": "controle_especial",
+    "revisado": true,
+    "alerta": "Contraindicada com uso de opioides: exigir 7 a 10 dias sem uso. Monitorar fígado.",
+    "modelos": [
+      {
+        "apresentacao": "50 mg comprimido",
+        "tipo": "continuo",
+        "uso": "Tome 1 comprimido por via oral, 1 vez ao dia.",
+        "fonte": "guia"
+      }
+    ]
+  },
+  "Nicotina": {
+    "classe": "Reposição de nicotina",
+    "receituario": null,
+    "revisado": true,
+    "alerta": "Para mais de 10 cigarros por dia. Cautela em infarto recente e arritmia grave. Reduzir depois para 14 mg e 7 mg.",
+    "modelos": [
+      {
+        "apresentacao": "21 mg/24 h adesivo",
+        "tipo": "determinado",
+        "unidade": "adesivo",
+        "por_dia": 1,
+        "dias": 42,
+        "uso": "Aplique 1 adesivo na pele limpa e seca, 1 vez ao dia, por {dias} dias. Retire o adesivo anterior antes de cada troca.",
+        "fonte": "guia"
+      }
+    ]
+  }
+}

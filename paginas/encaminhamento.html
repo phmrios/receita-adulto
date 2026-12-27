@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#005a9c" />
+    <title>Encaminhamento para APS</title>
+    <link rel="manifest" href="../assets/manifest.webmanifest" />
+    <link rel="icon" href="../assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar" aria-label="Páginas">
+      <ul>
+        <li><a href="../index.html">Receita</a></li>
+        <li><a href="acls.html">ACLS</a></li>
+        <li><a href="cad.html">CAD</a></li>
+        <li><a href="hidratacao.html">Hidratação</a></li>
+        <li><a href="encaminhamento.html" class="active" aria-current="page">Encaminhamento</a></li>
+      </ul>
+    </nav>
+
+    <main class="container">
+      <h1>Encaminhamento para APS</h1>
+      <form id="ficha" novalidate>
+        <label for="nome">Nome do paciente</label>
+        <input type="text" id="nome" name="nome" placeholder="opcional" autocomplete="off" />
+        <div class="linha">
+          <div class="campo">
+            <label for="idade">Idade (anos)</label>
+            <input type="number" id="idade" name="idade" min="18" max="120" step="1" inputmode="decimal" placeholder="opcional" />
+          </div>
+        </div>
+        <label for="diagnostico">Hipótese diagnóstica / queixa</label>
+        <input type="text" id="diagnostico" name="diagnostico" placeholder="Ex: lombalgia há 3 dias" autocomplete="off" />
+        <label for="conduta">Conduta realizada</label>
+        <textarea id="conduta" name="conduta" rows="3" placeholder="Ex: avaliado, sem sinais de gravidade, prescrito sintomático."></textarea>
+        <button type="submit">Gerar</button>
+        <div id="mensagem-form" class="mensagem" role="alert" hidden></div>
+      </form>
+
+      <h2>Resultado</h2>
+      <pre id="saida" class="resultado"></pre>
+      <div class="acoes">
+        <button type="button" class="secundario" data-copiar="#saida">Copiar</button>
+        <button type="button" class="secundario" data-imprimir="#saida">Imprimir</button>
+        <span class="mensagem" role="status" hidden></span>
+      </div>
+    </main>
+
+    <footer class="rodape">Ferramenta de apoio. Confira o texto antes de usar.</footer>
+    <script type="module">
+      import { ligarFicha } from "../js/pagina.js";
+      import { gerarEncaminhamento } from "../js/encaminhamento.js";
+      ligarFicha(gerarEncaminhamento);
+    </script>
+  </body>
+</html>
