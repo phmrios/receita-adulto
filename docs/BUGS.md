@@ -16,7 +16,7 @@ Nenhum bug conhecido em aberto.
 | BUG-07 | O modo offline apagava caches de outros sites | Apaga só os que têm o prefixo deste site |
 | BUG-08 | O modo offline guardava páginas de erro | Guarda só respostas válidas |
 
-BUG-02 a BUG-08 vieram da versão pediátrica e podem continuar existindo lá.
+BUG-02 a BUG-08 vieram da versão pediátrica. Lá, BUG-02, 03, 07 e 08 foram corrigidos em 26/12/2026; os demais podem continuar existindo.
 
 ## Como registrar
 

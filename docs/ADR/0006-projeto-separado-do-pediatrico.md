@@ -15,4 +15,4 @@ Remover o git desta pasta e usar um repositório novo no GitHub, a ser criado pe
 - Os dois sites evoluem sem interferir um no outro.
 - Correções no código comum precisam ser levadas de um projeto ao outro à mão.
 - Até haver um repositório novo, não há histórico para desfazer alterações.
-- Se os dois forem publicados no mesmo domínio, os caches podem colidir (BUG-07).
+- Os dois são publicados em `phmrios.github.io`. Cada um usa um prefixo próprio de cache (`receita-adulto-` e `receita-pediatrica-`) e só apaga o que é seu. Não mude esses prefixos.
