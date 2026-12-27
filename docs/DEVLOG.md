@@ -19,6 +19,7 @@ Mais recente primeiro. O DEVLOG registra o trabalho; o [CHANGELOG](CHANGELOG.md)
 - Criado o repositório `phmrios/receita-adulto` e feito o primeiro commit.
 - O responsável aprovou as fichas de ACLS, CAD e Hidratação. Site publicado pelo GitHub Pages.
 - Corrigidos no site pediátrico o choque ignorado na Hidratação e o conflito do modo offline. Os dois sites foram testados juntos, no mesmo endereço e sem internet.
+- Ícone do adulto em verde, para não confundir com o pediátrico (azul), e versões PNG para a tela inicial do celular.
 
 ## 26/12/2026 — organização
 

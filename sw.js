@@ -1,7 +1,7 @@
 // sw.js — guarda o site no aparelho para funcionar sem internet.
 // Ao alterar qualquer arquivo, aumente o número da VERSAO.
 const PREFIXO = "receita-adulto-";
-const VERSAO = `${PREFIXO}v4`;
+const VERSAO = `${PREFIXO}v5`;
 
 const ARQUIVOS = [
   "./",
@@ -12,6 +12,8 @@ const ARQUIVOS = [
   "paginas/hidratacao.html",
   "css/style.css",
   "assets/icon.svg",
+  "assets/icon-180.png",
+  "assets/icon-512.png",
   "assets/manifest.webmanifest",
   "js/acls.js",
   "js/cad.js",
