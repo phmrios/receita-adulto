@@ -3,8 +3,8 @@
    =========================== */
 :root {
   color-scheme: light dark;
-  --accent: #005a9c;
-  --accent-hover: #00467a;
+  --accent: #166534;
+  --accent-hover: #14532d;
   --on-accent: #ffffff;
   --bg: #f4f6f9;
   --surface: #ffffff;
@@ -23,9 +23,9 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --accent: #4da3e0;
-    --accent-hover: #74b8ea;
-    --on-accent: #0b1a26;
+    --accent: #4ade80;
+    --accent-hover: #86efac;
+    --on-accent: #052e16;
     --bg: #12161b;
     --surface: #1b2128;
     --surface-2: #232a33;
@@ -346,7 +346,7 @@ pre.resultado {
    Navegação e rodapé
    =========================== */
 .navbar {
-  background-color: #005a9c;
+  background-color: #166534;
   padding: 0.5rem 1rem;
   position: sticky;
   top: 0;
